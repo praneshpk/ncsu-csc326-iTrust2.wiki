@@ -7,6 +7,7 @@ Goals:
 * Receive at least an A- as the final grade
 
 Ground Rules:
+* We will create a scrum at least once per week to share progress and ask for help if needed
 * Be smart with pull requests (don't approve immediately without looking at code)
 * When merging to master, receive everyone's approval first
 * Don't push to other branches until majority of bugs are fixed (ask for help if needed)
