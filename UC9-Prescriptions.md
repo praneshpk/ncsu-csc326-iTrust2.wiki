@@ -24,5 +24,5 @@ The system should be able to handle the addition of 10-15 new NDCs for demonstra
 | 910 | Patient views their prescription | Patient | HCP | View | Yes |
 
 ## 9.6 Data Format
-| Transaction Code | Verbose Description | Logged in MID | Secondary MID | Transaction Type | Patient Viewable |
-|------------------|---------------------|---------------|---------------|------------------|------------------|
+| Field | Format |
+|-------|-------|
