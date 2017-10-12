@@ -7,10 +7,12 @@ Below are the ground rules our team established at the beginning of the project.
 * Don't push to other branches until majority of bugs are fixed (ask for help if needed).
 
 ## Work Quality:
+* Each team member should be expected to commit their best quality of work.
+* This will allow for easier integration into other team member's work.
 
 ## Team Participation:
 * Issues will be assigned equally to whatever part of the code base everyone has experience with.
-* Cameron has been designated to be the Project Manager, meaning he will focus on organizing the issues and keeping them up to date with the team's progress.
+* The 'time estimated' should be about equal for each team member for each iteration
 
 ## Accountability:
 * Hold each other accountable for getting their issues done on time and responding to each other when needed.
@@ -25,7 +27,11 @@ Below are the ground rules our team established at the beginning of the project.
 
 Each team member should initial here to show they agree with the ground rules:
 Cameron Estroff: _____________
+
 Will Glas: _____________
+
 Tucker Wall: _____________
+
 Pranesh Kamalakanthan: _____________
+
 Kat Mitchell: _____________
