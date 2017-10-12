@@ -23,10 +23,8 @@ An admin can edit the list of ICD-10 codes in the iTrust2 system.
 | Transaction Code | Verbose Description | Logged in MID | Secondary MID | Transaction Type | Patient Viewable |
 |------------------|---------------------|---------------|---------------|------------------|------------------|
 | 1000              | Add a diagnosis | HCP | Patient | Create | Yes |
-| 1001              | Create a prescription | HCP | Patient | Create | Yes |
-| 1002              | Create a prescription | HCP | Patient | Create | Yes |
-| 1003              | Create a prescription | HCP | Patient | Create | Yes |
-| 1004              | Create a prescription | HCP | Patient | Create | Yes |
-| 1005              | Create a prescription | HCP | Patient | Create | Yes |
+| 1001              | View a diagnosis | Patient | HCP | View | Yes |
+| 1002              | Update IDC-10 codes | Admin | none | Update | No |
 
 ## 10.6 Data Format
+TBA
