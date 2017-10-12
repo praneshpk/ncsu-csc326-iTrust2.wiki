@@ -1,6 +1,5 @@
 # 1.1 Preconditions
-
-# 1.2 Main Flow
+The iTrust2 HCP has authenticated themselves in the iTrust2 Medical Records system
 
 # 1.3 Sub-flows
 
