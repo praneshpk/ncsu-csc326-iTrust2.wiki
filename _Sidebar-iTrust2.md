@@ -1,4 +1,4 @@
-### [iTrust2](../)
+## [iTrust2](../)
 ***
 * [Developer's Guide](https://github.ncsu.edu/engr-csc326-staff/iTrust2-v1/wiki/developers-guide)
 * Requirements
