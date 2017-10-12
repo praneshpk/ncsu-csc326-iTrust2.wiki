@@ -19,4 +19,5 @@ The system should be able to handle the addition of 10-15 new NDCs for demonstra
 ## 1.5 Logging
 | Transaction Code | Verbose Description | Logged in MID | Secondary MID | Transaction Type | Patient Viewable |
 |------------------|---------------------|---------------|---------------|------------------|------------------|
+| 900              | Create a prescription | HCP | Patient | Create | Yes |
 ## 1.6 Data Format
