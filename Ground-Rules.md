@@ -25,7 +25,8 @@ Below are the ground rules our team established at the beginning of the project.
 * Overall, if you don't do your work, you will be roasted in the team evaluation.
 
 
-Each team member should initial here to show they agree with the ground rules:
+
+Each team member should **initial here **to show they agree with the ground rules:
 
 Cameron Estroff: _____________
 
