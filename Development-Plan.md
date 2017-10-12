@@ -16,28 +16,28 @@
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
-| Team Forming           | 0         | 1       | All      | 20 min        |             |
+| Team Forming           |           |         |          |               |             |
 
 <h2> Iteration 2 </h2>
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
-| Team Forming           | 0         | 1       | All      | 20 min        |             |
+| Team Forming           |           |         |          |               |             |
 
 <h2> Iteration 3 </h2>
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
-| Team Forming           | 0         | 1       | All      | 20 min        |             |
+| Team Forming           |           |         |          |               |             |
 
 <h2> Iteration 4 </h2>
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
-| Team Forming           | 0         | 1       | All      | 20 min        |             |
+| Team Forming           |           |         |          |               |             |
 
 <h2> Iteration 5 </h2>
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
-| Team Forming           | 0         | 1       | All      | 20 min        |             |
+| Team Forming           |           |         |          |               |             |
