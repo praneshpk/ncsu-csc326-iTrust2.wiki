@@ -2,6 +2,8 @@ Welcome to the csc326-TP-203-1 wiki!
 
 ## Useful links to use throughout the project:
 
+* [Team Project Overview](https://pages.github.ncsu.edu/engr-csc326-staff/326-course-materials/team-project/)
+
 * [Teaching Staff GitHub Repo](https://github.ncsu.edu/engr-csc326-staff/iTrust2-v1)
 
 * [Ground Rules](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Ground-Rules)
