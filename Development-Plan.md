@@ -1,5 +1,6 @@
 <h1> Development Plan </h1>
 
+<h2> Iteration 0 </h2>
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
 | Team Forming           | 0         | 1       | All      | 20 min        |             |
