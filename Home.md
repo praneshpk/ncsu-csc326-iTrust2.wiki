@@ -1,6 +1,6 @@
 Welcome to the csc326-TP-203-1 wiki!
 
-Useful links to use throughout the project:
+## Useful links to use throughout the project:
 
 * [Teaching Staff GitHub Repo](https://github.ncsu.edu/engr-csc326-staff/iTrust2-v1)
 
