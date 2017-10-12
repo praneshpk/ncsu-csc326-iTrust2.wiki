@@ -40,4 +40,4 @@
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
-| Team Forming           |           |         |          |               |             |
+| Task                   |           |         |          |               |             |
