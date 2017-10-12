@@ -17,6 +17,5 @@ The system should be able to handle the addition of 10-15 new NDCs for demonstra
 ## 1.4 Alternative Flows
 * [E1] An error message is displayed describing which entries do not conform to the appropriate data formats
 ## 1.5 Logging
-
-
+| Transaction Code | Verbose Description | Logged in MID | Secondary MID | Transaction Type | Patient Viewable |
 ## 1.6 Data Format
