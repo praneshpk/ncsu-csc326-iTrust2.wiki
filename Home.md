@@ -12,7 +12,7 @@ Welcome to the csc326-TP-203-1 wiki!
 
 * [Development Plan](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Development-Plan)
 
-* Requirements for the new iTrust2:
+* [Requirements for the new iTrust2](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Requirements):
   * [UC1 - Prescriptions](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/UC1-Prescriptions)
   * [UC2 - Diagnoses](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/UC2-Diagnoses)
   * [UC3 - Password Functionality](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/UC3-PasswordFunctionality)
