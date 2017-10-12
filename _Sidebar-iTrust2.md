@@ -1,6 +1,6 @@
 ## [iTrust2](../)
 * [Developer's Guide](https://github.ncsu.edu/engr-csc326-staff/iTrust2-v1/wiki/developers-guide)
-* [Requirements](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Requirements)
+* [Requirements](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/iTrust2-Requirements)
   * [UC1 Prescriptions](UC1-Prescriptions)
   * [UC2 Diagnoses](UC2-Diagnoses)
   * [UC3 Password Functionality](UC3-PasswordFunctionality)
