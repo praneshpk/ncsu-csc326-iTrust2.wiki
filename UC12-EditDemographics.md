@@ -2,7 +2,7 @@
 The iTrust2 HCP has authenticated themselves in the iTrust2 Medical Records system.
 
 ## 1.2 Main Flow
-An HCP navigates to the Document Office Visit form and selects a patient. The HCP can update the selected patients demographics [S1] if they choose.
+An HCP navigates to the Document Office Visit form and selects a patient. The HCP can update the selected patients demographics [S1] if they choose.<br>
 The HCP enters health metrics appropriate for the age of the patient: under 3 years [S2], between 3 years and under 12 years [S3], and 12 and over [S4]. All ages are calculated as calendar years between the date of the office visit and the patient’s birthdate. The HCP can edit the basic health metrics. For creating or editing an office visit, the HCP enters the appropriate information and submits. A success message is displayed and the HCP sees the saved information.
 
 The patient can view the basic health metrics recorded for an office visit.
