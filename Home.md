@@ -13,7 +13,7 @@ Welcome to the csc326-TP-203-1 wiki!
 * [Development Plan](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Development-Plan)
 
 * [Requirements for the new iTrust2](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/iTrust2-Requirements):
-  * [UC1 - Prescriptions](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/UC1-Prescriptions)
-  * [UC2 - Diagnoses](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/UC2-Diagnoses)
-  * [UC3 - Password Functionality](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/UC3-PasswordFunctionality)
-  * [UC4 - Edit Demographics (HCP)](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/UC4-EditDemographics)
+  * [UC9 - Prescriptions](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/UC9-Prescriptions)
+  * [UC10 - Diagnoses](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/UC10-Diagnoses)
+  * [UC11 - Password Functionality](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/UC11-PasswordFunctionality)
+  * [UC12 - Edit Demographics (HCP)](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/UC12-EditDemographics)
