@@ -15,7 +15,7 @@ The patient can view the basic health metrics recorded for an office visit.<br>
  * [S4] If the patient is 12 calendar years of age or older, the HCP enters the height, weight, blood pressure, household smoking status [S4], patient smoking status [S5], high density lipoproteins (HDL) cholesterol, low density lipoproteins (LDL) cholesterol, and triglycerides [E2].<br><br>
  * [S5] The HCP selects one of the following menu options to specify the smoking status of household members: 1 - non-smoking household, 2 - outdoor smokers, 3 - indoor smokers.<br><br>
  * [S6] The HCP selects one of the following menu options to specify the smoking status of the patient: 1 - Never smoker; 2 - Former smoker; 3 - Current some days smoker; 4 - Current every day smoker; 5 - Smoker, current status unknown; 9 - unknown if ever smoked.<br>
-<br>
+
 ## 1.4 Alternative Flows
  * [E1] No patients exist in the system, so no demographics or office visits can be documented.<br>
  * [E2] An error message is displayed describing which entries do not conform to the appropriate data formats<br>
