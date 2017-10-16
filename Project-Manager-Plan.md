@@ -4,8 +4,8 @@
 
 ## Team Roles
 * **Iteration 0:**
-  * Team Leader - 
-  * Development Leader - 
+  * Team Leader - Cameron
+  * Development Leader - Will
   * Planning Leader - 
   * QA Leader - 
   * Process Leader - 
