@@ -64,31 +64,31 @@
 | Jenkins Executor Setup     | 0         | 7       | crestrof          | 30 min        |             |
 | Team Check-in              | 0         | 8       | All               | 10 min        |  10 min     |
 
-<h3> Iteration 1 </h3>
+<h3> Iteration 1A </h3>
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
 | Task                   |           |         |          |               |             |
 
-<h3> Iteration 2 </h3>
+<h3> Iteration 1B </h3>
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
 | Task                   |           |         |          |               |             |
 
-<h3> Iteration 3 </h3>
+<h3> Iteration 2A </h3>
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
 | Task                   |           |         |          |               |             |
 
-<h3> Iteration 4 </h3>
+<h3> Iteration 2B </h3>
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
 | Task                   |           |         |          |               |             |
 
-<h3> Iteration 5 </h3>
+<h3> Delivery </h3>
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
