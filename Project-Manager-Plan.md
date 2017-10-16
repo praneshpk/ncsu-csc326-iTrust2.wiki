@@ -51,3 +51,45 @@
 * Once a week, the process leader will request everyone's approval for a large merge into master. This will only be done off of a green development build and with everyone's approval.
 
 ## Development Plan
+<h3> Iteration 0 </h3>
+
+| Task                       | Iteration | Issue # | Owner             | Time Estimate | Actual Time |
+|----------------------------|-----------|---------|-------------------|---------------|-------------|
+| Team Forming               | 0         | 1       | All               | 20 min        |   30 min    |
+| Document Requirements      | 0         | 2       | All               | 30 min        |             |
+| Development Plan           | 0         | 3       | crestrof          | 1 hr          |             |
+| Project Manager Plan       | 0         | 4       | crestrof          | 1 hr          |             |
+| System Test Plan           | 0         | 5       | jtwall3 & pkamala | 3 hrs         |             |
+| GitHub Setup               | 0         | 6       | jtwall3           | 30 min        |             |
+| Jenkins Executor Setup     | 0         | 7       | crestrof          | 30 min        |             |
+| Team Check-in              | 0         | 8       | All               | 10 min        |  10 min     |
+
+<h3> Iteration 1 </h3>
+
+| Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
+|------------------------|-----------|---------|----------|---------------|-------------|
+| Task                   |           |         |          |               |             |
+
+<h3> Iteration 2 </h3>
+
+| Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
+|------------------------|-----------|---------|----------|---------------|-------------|
+| Task                   |           |         |          |               |             |
+
+<h3> Iteration 3 </h3>
+
+| Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
+|------------------------|-----------|---------|----------|---------------|-------------|
+| Task                   |           |         |          |               |             |
+
+<h3> Iteration 4 </h3>
+
+| Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
+|------------------------|-----------|---------|----------|---------------|-------------|
+| Task                   |           |         |          |               |             |
+
+<h3> Iteration 5 </h3>
+
+| Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
+|------------------------|-----------|---------|----------|---------------|-------------|
+| Task                   |           |         |          |               |             |
