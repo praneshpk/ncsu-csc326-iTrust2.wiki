@@ -6,9 +6,9 @@
 * **Iteration 0:**
   * Team Leader - Cameron
   * Development Leader - Will
-  * Planning Leader - 
-  * QA Leader - 
-  * Process Leader - 
+  * Planning Leader - Kat
+  * QA Leader - Tucker
+  * Process Leader - Pranesh
 
 * **Iteration 1A:**
   * Team Leader - 
