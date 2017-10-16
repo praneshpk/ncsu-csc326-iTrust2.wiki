@@ -1,1 +1,7 @@
 # Header 1 Design Document
+# Header 2 UC9
+Our design for adding prescriptions is pretty cut and dry from the REST API design paradigm. There will be a page for adding prescriptions to the system in the HCP's view, and from there a prescription can be created, associated with a patient, and then optionally associated with an office visit. This page will call an endpoint in APIPrescriptionController which will create the Prescription object, add it to a list of the prescriptions for the selected patient, and added to an office visit if one was specified. In the backend, Prescription is a persistent class that will have a table in the database. Each Patient object will have a list of Prescription objects that are associated with it. Each OfficeVisit will have a Prescription field that can be null if no prescription is added. There also be a page only accessible to admin users that allows NDC codes to be added or deleted. This will be facilitated by a table in the DB storing the added NDC codes, and two endpoints in the prescription controller that allows NDC codes to be added or deleted from the system.
+![UML Diagram](https://media.github.ncsu.edu/user/4611/files/cdd6669c-b285-11e7-90f2-b96aeea32aa0)
+# Header 2 UC10
+# Header 2 UC11
+# Header 2 UC12
