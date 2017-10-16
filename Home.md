@@ -12,6 +12,8 @@ Welcome to the csc326-TP-203-1 wiki!
 
 * [Development Plan](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Development-Plan)
 
+* [Design Document](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Design-Document)
+
 * [Project Manager Plan](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Project-Manager-Plan)
 
 * [Requirements for the new iTrust2](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/iTrust2-Requirements):
