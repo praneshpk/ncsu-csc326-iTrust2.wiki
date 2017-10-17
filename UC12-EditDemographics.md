@@ -16,4 +16,4 @@ The HCP can update the patient's demographics.[E1][S1]<br>
 | 1200 | HCP updates a user's demographics | HCP | Patient | Edit | Yes |
 
 ## 1.6 Data Format
-Refer to this.
+Refer to (this.)[https://github.ncsu.edu/engr-csc326-staff/iTrust2-v1/wiki/uc4#46-data-format]
