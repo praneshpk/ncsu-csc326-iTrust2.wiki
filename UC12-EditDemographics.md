@@ -2,13 +2,13 @@
 An HCP is a registered user of the iTrust2 Medical Records system. The user has authenticated themselves in the iTrust2 Medical Records system. The HCP has begun documenting an office visit for a patient.
 
 ## 1.2 Main Flow
-The HCP can update the patient's demographics.[E1][S1]<br>
+The HCP can update the patient's demographics [A1][S1].<br>
 
 ## 1.3 Sub-flows
  * [S1] The HCP modifies the patient's first name, last name, preferred name (optional), father's username (optional), mother's username (optional), email address, address, city, state, zip code, phone number, date of birth, blood type, ethnicity, and gender in the corresponding fields.<br><br>
 
 ## 1.4 Alternative Flows
- * [E1] An error message is displayed describing which entries of the demographics are not in the correct format.<br>
+ * [A1] An error message is displayed describing which entries of the demographics are not in the correct format.<br>
 
 ## 1.5 Logging
 | Transaction Code | Verbose Description | Logged in MID | Secondary MID | Transaction Type | Patient Viewable |
