@@ -2,7 +2,7 @@
 An HCP, Patient, or Admin is a registered user of the iTrust2 Medical Records system. The user has authenticated themselves in the iTrust2 Medical Records system.
 
 ## 9.2 Main Flow
-An HCP can add a new prescription [S1] and, if desired, associates it with an office visit [S2].
+An HCP can add a new prescription [S1] and, if desired, associate it with an office visit [S2].
 
 The patient should be to view their current and past prescriptions and information about the prescription.
 
