@@ -1,12 +1,12 @@
 ## 10.1 Preconditions
-The iTrust2 User has authenticated themselves in the iTrust2 Medical Records system.
+An HCP, Patient, or Admin is a registered user of the iTrust2 Medical Records system. The user has authenticated themselves in the iTrust2 Medical Records system. The HCP has begun documenting an office visit for a patient and has filled out the general information and the basic health metrics.
 
 ## 10.2 Main Flow
-An HCP begins documenting an office visit for a patient. The HCP can enter the basic information, basic health information, and the diagnosis and ICD-10 codes [S1].
+The HCP can enter a diagnosis and the corresponding ICD-10 codes [S1].
 
-A patient can view their current and past diagnosis and ICD-10 codes.
+A patient can view their current and past diagnosis and ICD-10 codes [S2].
 
-An admin can edit the list of ICD-10 codes in the iTrust2 system.
+An admin can edit the list of ICD-10 codes in the iTrust2 system [S3].
 
 ## 10.3 Sub-flows
  * [S1] The HCP enters a diagnosis and an ICD-10 code and then clicks submit.
