@@ -1,4 +1,5 @@
-Welcome to the csc326-TP-203-1 wiki!
+Welcome to the csc326-TP-203-1 wiki! 
+We are team #1 for a reason.
 
 ## Useful links to use throughout the project:
 
