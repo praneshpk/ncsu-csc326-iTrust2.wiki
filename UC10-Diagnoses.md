@@ -6,14 +6,15 @@ The HCP can enter a diagnosis and the corresponding ICD-10 codes [S1].
 
 A patient can view their current and past diagnosis and ICD-10 codes.
 
-An admin can update the list of ICD-10 codes in the iTrust2 system.
+An admin can update the list of ICD-10 codes and associated diagnoses in the iTrust2 system [S2].
 
 ## 10.3 Sub-flows
- * [S1] The HCP enters a diagnosis and an ICD-10 code and after other information is entered, clicks submit [A1][A2].
+ * [S1] The HCP selects a diagnosis and an ICD-10 code from the dropdown list and after other information is entered, clicks submit [A1].
+ * [S2] An admin user enters an ICD-10 code and a name for the diagnosis and clicks add [A2].
 
 ## 10.4 Alternative Flows
- * [A1] The HCP enters an ICD-10 code that does not exist in the system. An error message is displayed.
- * [A2] The HCP doesn't enter an ICD-10 for the office visit. An error message is displayed.
+ * [A1] The HCP doesn't select an ICD-10 for the office visit. An error message is displayed.
+ * [A2] The entered ICD-10 code does not follow the specified format. An error message is displayed.
 
 ## 10.5 Logging
 
