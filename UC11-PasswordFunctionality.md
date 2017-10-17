@@ -25,5 +25,3 @@ A user selects to reset their password from the login screen. The user is sent a
 | Field | Format |
 |------------------|---------------------|
 | New password         | 6-20 characters |
-
-## 11.7 Acceptance Scenarios
