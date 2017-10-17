@@ -1,9 +1,10 @@
 This is the page for our system tests.
 
 Tucker - 3 tests for UC10 & 3 tests for UC12. <br/>
-Pranesh (culturally insensitive Git Hub underlining your name in the editor smh) - 3 tests for UC9 & 3 tests for UC11.
+Pranesh - 3 tests for UC9 & 3 tests for UC11.
 
-UC10 - Diagnosis (these are not my actual tests I am just outlining them.)
+## UC10 - Diagnosis
+(these are not my actual tests I am just outlining them.)
 
 Precondition 1: Admin Tom Sank is a valid user in iTrust2. "Contusion of right ankle" and "S90.01" is the ICD-10 code that is in iTrust2.
 
