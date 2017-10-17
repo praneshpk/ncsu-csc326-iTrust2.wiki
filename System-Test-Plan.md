@@ -1,6 +1,7 @@
 This is the page for our system tests.
 
-Tucker will do 3 tests for UC10 and 3 tests for UC12. <br/>
+Tucker - 3 tests for UC10 & 3 tests for UC12. <br/>
+Pranesh (culturally insensitive Git Hub underlining your name in the editor smh) - 3 tests for UC9 & 3 tests for UC11.
 
 UC10 - Diagnosis (these are not my actual tests I am just outlining them.)
 
@@ -20,6 +21,7 @@ Precondition 3: Precondition 2 and Test 2a.
 
 3a. Sally Sue logs in to iTrust2 and views her office visit and diagnosis.
 
-UC12 - R
+UC12 - Edit Demographics
 
-Pranesh (culturally insensitive Git Hub underlining your name in the editor smh -_-) will do 3 tests for UC9 and 3 tests for UC11.
+Precondition 1:
+
