@@ -4,9 +4,9 @@ An HCP, Patient, or Admin is a registered user of the iTrust2 Medical Records sy
 ## 10.2 Main Flow
 The HCP can enter a diagnosis and the corresponding ICD-10 codes [S1].
 
-A patient can view their current and past diagnosis and ICD-10 codes [S2].
+A patient can view their current and past diagnosis and ICD-10 codes.
 
-An admin can update the list of ICD-10 codes in the iTrust2 system [S3].
+An admin can update the list of ICD-10 codes in the iTrust2 system.
 
 ## 10.3 Sub-flows
  * [S1] The HCP enters a diagnosis and an ICD-10 code and after other information is entered, clicks submit [A1][A2].
