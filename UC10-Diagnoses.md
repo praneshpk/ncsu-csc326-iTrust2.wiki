@@ -9,9 +9,9 @@ A patient can view their current and past diagnosis and ICD-10 codes [S2].
 An admin can edit the list of ICD-10 codes in the iTrust2 system [S3].
 
 ## 10.3 Sub-flows
- * [S1] The HCP enters a diagnosis and an ICD-10 code and then clicks submit.
+ * [S1] The HCP enters a diagnosis and an ICD-10 code and after other information is entered, clicks submit [A1][A2].
  * [S2] A patient selects one of their past office visits and view their diagnosis.
- * [S3] An admin updates the list of ICD-10 codes in the system.
+ * [S3] An admin updates the list of ICD-10 codes in the system [A3].
 
 ## 10.4 Alternative Flows
  * [A1] The HCP enters an ICD-10 code that does not exist in the system. An error message is displayed.
@@ -40,4 +40,4 @@ Examples: <br/>
 • A69.21 – Meningitis due to Lyme disease <br/>
 • S52.131a – Displaced fracture of neck of right radius, initial encounter for closed fracture<br/><br/>
 
-(found at https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwjomZC0rvbWAhXJbSYKHYbaBIIQFggqMAE&url=https%3A%2F%2Fwww.cms.gov%2FMedicare%2FCoding%2FICD10%2Fdownloads%2FICD-10Overview.pdf&usg=AOvVaw2WX6e8poxe-N5EBfHZYUNi)
+Found [here](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwjomZC0rvbWAhXJbSYKHYbaBIIQFggqMAE&url=https%3A%2F%2Fwww.cms.gov%2FMedicare%2FCoding%2FICD10%2Fdownloads%2FICD-10Overview.pdf&usg=AOvVaw2WX6e8poxe-N5EBfHZYUNi)
