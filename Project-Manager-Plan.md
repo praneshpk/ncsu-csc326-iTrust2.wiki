@@ -9,7 +9,6 @@
   * Planning Leader - Kat
   * QA Leader - Tucker
   * Process Leader - Pranesh
-![Burndown Chart](https://drive.google.com/a/ncsu.edu/file/d/0BwgYIrir493wLXJkY2VKVjZfLTQ/view?usp=sharing)
 
 * **Iteration 1A:**
   * Team Leader - 
