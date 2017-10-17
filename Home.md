@@ -11,8 +11,6 @@ We are team #1 for a reason.
 
 * [Team Goals](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Team-Goals)
 
-* [Development Plan](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Development-Plan)
-
 * [Design Document](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Design-Document)
 
 * [System Test Plan](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/System-Test-Plan)
