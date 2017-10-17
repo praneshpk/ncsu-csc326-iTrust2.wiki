@@ -1,6 +1,6 @@
 ## Introduction
-* **Project Statement -** TODO
-* **Goals & Benefits -** TODO
+* **Project Statement -** The problem we are trying to solve is that the current iTrust2 functionality is not sufficient for a full healthcare practice to use. Key aspects of what is needed by healthcare professionals, such as prescriptions and diagnoses, currently do not exist.
+* **Goals & Benefits -** The goals of the iTrust2 enhancements are to make it a fully operational healthcare practice software system. The benefits of these enhancements include allowing prescription and diagnoses data to be entered. It also allows users to change their password, and HCP users to document and edit office visit health metrics. The benefits would be that this software could be sold to more healthcare practices since it is now fully functioning.
 
 ## Team Roles
 * **Iteration 0:**
