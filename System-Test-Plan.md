@@ -1,7 +1,7 @@
 This is the page for our system tests.
 
-Tucker - 3 tests for UC10 & 3 tests for UC12. <br/>
-Pranesh - 3 tests for UC9 & 3 tests for UC11.
+Tucker - At least 3 tests for UC10 & UC12. <br/>
+Pranesh - At least 3 tests for UC9 & UC11.
 
 ## UC10 - Diagnosis
 (these are not my actual tests I am just outlining them.)
@@ -26,4 +26,8 @@ Test 3a. Sally Sue logs in to iTrust2 and views her office visit and diagnosis.
 
 Precondition 1: Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2 (with all of her info). Bill selects on Sally to document an office visit for her.
 
-Test 1a. 
+Test 1a. Bill changes her phone number to 111-111-1111. He then fills out the rest of the office visit and submits it. There is a success message displayed.
+
+Test 1b. Bill changes her phone number to 123-2. He then fills out the rest of the office visit and submits it. There is an error message that says that the phone number was not entered correctly.
+
+Test 1b. Bill erases her phone number and does not fill in anything in the input box. He then fills out the rest of the office visit and submits it. There is an error message that says that the phone number was not entered.
