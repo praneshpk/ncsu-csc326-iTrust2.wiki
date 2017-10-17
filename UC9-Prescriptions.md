@@ -26,4 +26,8 @@ The system should be able to handle the addition of 10-15 new NDCs for demonstra
 ## 9.6 Data Format
 | Field | Format |
 |-------|-------|
-|
+|Name | String |
+|Dosage | integer (miligrams) **greater than 0**|
+|Start date| MM/DD/YYYY|
+|End date | MM/DD/YYYY|
+|Number of renewals| non-negative integer|
