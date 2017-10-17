@@ -13,7 +13,7 @@ The administrator should be able to update the list of NDCs in the system.
 * [S2] An HCP selects the office visit to associate the prescription with from a dropdown
 
 ## 9.4 Alternative Flows
-* [E1] An error message is displayed describing which entries do not conform to the appropriate data formats.
+* [A1] An error message is displayed describing which entries do not conform to the appropriate data formats.
 
 ## 9.5 Logging
 | Transaction Code | Verbose Description | Logged in MID | Secondary MID | Transaction Type | Patient Viewable |
