@@ -64,6 +64,9 @@
 | Jenkins Executor Setup     | 0         | 7       | crestrof          | 30 min        |             |
 | Team Check-in              | 0         | 8       | All               | 10 min        |  10 min     |
 
+![Burndown Chart](https://media.github.ncsu.edu/user/3797/files/c86f4f9c-b34e-11e7-93e2-00c6dc39b245)
+
+
 <h3> Iteration 1A </h3>
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
