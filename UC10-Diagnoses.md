@@ -29,15 +29,15 @@ An admin can edit the list of ICD-10 codes in the iTrust2 system.
 
 ## 10.6 Data Format
 
-ICD-10-CM Diagnoses Codes:
-3–7 digits
-Digit 1 is alpha
-Digit 2 is numeric
-Digits 3–7 are alpha or numeric (alpha digits are not case sensitive)
-Decimal is after third digit 
-Examples: 
-• A78 – Q fever 
-• A69.21 – Meningitis due to Lyme disease 
-• S52.131a – Displaced fracture of neck of right radius, initial encounter for closed fracture
+ICD-10-CM Diagnoses Codes: <br/>
+3–7 digits<br/>
+Digit 1 is alpha<br/>
+Digit 2 is numeric<br/>
+Digits 3–7 are alpha or numeric (alpha digits are not case sensitive)<br/>
+Decimal is after third digit <br/>
+Examples: <br/>
+• A78 – Q fever <br/>
+• A69.21 – Meningitis due to Lyme disease <br/>
+• S52.131a – Displaced fracture of neck of right radius, initial encounter for closed fracture<br/><br/>
 
 (found at https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwjomZC0rvbWAhXJbSYKHYbaBIIQFggqMAE&url=https%3A%2F%2Fwww.cms.gov%2FMedicare%2FCoding%2FICD10%2Fdownloads%2FICD-10Overview.pdf&usg=AOvVaw2WX6e8poxe-N5EBfHZYUNi)
