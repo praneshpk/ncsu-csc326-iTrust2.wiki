@@ -40,4 +40,4 @@ Examples: <br/>
 • A69.21 – Meningitis due to Lyme disease <br/>
 • S52.131a – Displaced fracture of neck of right radius, initial encounter for closed fracture<br/><br/>
 
-Found [here](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwjomZC0rvbWAhXJbSYKHYbaBIIQFggqMAE&url=https%3A%2F%2Fwww.cms.gov%2FMedicare%2FCoding%2FICD10%2Fdownloads%2FICD-10Overview.pdf&usg=AOvVaw2WX6e8poxe-N5EBfHZYUNi)
+Taken from [here.](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwjomZC0rvbWAhXJbSYKHYbaBIIQFggqMAE&url=https%3A%2F%2Fwww.cms.gov%2FMedicare%2FCoding%2FICD10%2Fdownloads%2FICD-10Overview.pdf&usg=AOvVaw2WX6e8poxe-N5EBfHZYUNi)
