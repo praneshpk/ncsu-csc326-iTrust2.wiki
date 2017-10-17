@@ -23,8 +23,21 @@ An admin can edit the list of ICD-10 codes in the iTrust2 system.
 | Transaction Code | Verbose Description | Logged in MID | Secondary MID | Transaction Type | Patient Viewable |
 |------------------|---------------------|---------------|---------------|------------------|------------------|
 | 1000              | Add a diagnosis | HCP | Patient | Create | Yes |
-| 1001              | View a diagnosis | Patient | HCP | View | Yes |
-| 1002              | Update IDC-10 codes | Admin | none | Update | No |
+| 1001              | View a diagnosis | HCP | Patient | View | No|
+| 1002              | View a diagnosis | Patient | HCP | View | Yes |
+| 1003              | Update IDC-10 codes | Admin | none | Update | No |
 
 ## 10.6 Data Format
-TBA
+
+ICD-10-CM Diagnoses Codes:
+3–7 digits
+Digit 1 is alpha
+Digit 2 is numeric
+Digits 3–7 are alpha or numeric (alpha digits are not case sensitive)
+Decimal is after third digit 
+Examples: 
+• A78 – Q fever 
+• A69.21 – Meningitis due to Lyme disease 
+• S52.131a – Displaced fracture of neck of right radius, initial encounter for closed fracture
+
+(found at https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwjomZC0rvbWAhXJbSYKHYbaBIIQFggqMAE&url=https%3A%2F%2Fwww.cms.gov%2FMedicare%2FCoding%2FICD10%2Fdownloads%2FICD-10Overview.pdf&usg=AOvVaw2WX6e8poxe-N5EBfHZYUNi)
