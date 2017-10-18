@@ -1,7 +1,10 @@
 ## [UC9 - Prescriptions](UC9-Prescriptions)
+**Preconditions for all tests**
+>HCP Shelly Vang exists and authenticates into iTrust2. 
+
 ### TestID: addValidPrescription
-**Preconditions**
->HCP Shelly Vang authenticates into iTrust2. Dr. Vang adds a new prescription with the name: `Percoxanphetamine`, dosage: `60`mg start date: `10/17/2017`, end date: `10/17/2018`, renewals: `0`, NDC code: `63481-062-001`
+**Description**
+>Dr. Vang adds a new prescription with the name: `Percoxanphetamine`, dosage: `60`mg start date: `10/17/2017`, end date: `10/17/2018`, renewals: `0`, NDC code: `63481-062-001`
 
 **Expected Results**
 >The system displays a message that the prescription was successfully added
@@ -10,8 +13,8 @@
 > ...
 
 ### TestID: updateValidPrescription
-**Preconditions**
->HCP Shelly Vang authenticates into iTrust2. Dr. Vang selects a pre-existing prescription with the name: `Percoxanphetamine` and renews it.
+**Description**
+>Dr. Vang selects a pre-existing prescription with the name: `Percoxanphetamine` and renews it.
 
 **Expected Results**
 >The system displays a message that the prescription was successfully renewed
@@ -20,8 +23,8 @@
 > ...
 
 ### TestID: addInvalidPrescription
-**Preconditions**
->HCP Shelly Vang authenticates into iTrust2. Dr. Vang adds a new prescription with the name: `Immortality`, dosage: `0`mg, start date: `7/7/7777`, end date: `6/6/6666`, renewals: `0`, NDC code: `42081-012-011`
+**Description**
+>Dr. Vang adds a new prescription with the name: `Immortality`, dosage: `0`mg, start date: `7/7/7777`, end date: `6/6/6666`, renewals: `0`, NDC code: `42081-012-011`
 
 **Expected Results**
 >The system displays an error message for the incorrectly formatted fields
@@ -86,9 +89,15 @@
 >...
 
 ## [UC11 - Password Functionality](UC11-PasswordFunctionality)
+**Preconditions for all tests**
+>Patient Jedward Dabonem is a registered user of iTrust2.
+
 ### TestID: userValidChangePassword
 **Preconditions**
->Patient Jedward Dabonem authenticates into iTrust2. Jedward chooses to change his password by entering his current password: `mrspuffis1thiccbih` and entering his new password: `mrkrabsis1thiccbih`
+>Patient Jedward Dabonem authenticates into iTrust2.
+
+**Description**
+>Jedward chooses to change his password by entering his current password: `mrspuffis1thiccbih` and entering his new password: `mrkrabsis1thiccbih`
 
 **Expected Results**
 >The system displays a success message: `Password has been changed successfully`
@@ -97,7 +106,7 @@
 > ...
 
 ### TestID: resetPasswordLinkSent
-**Preconditions**
+**Description**
 >Patient Jedward Dabonem resets his password from the login screen by entering the email: `jedward.dabonem@tempinbox.com`
 
 **Expected Results**
@@ -108,7 +117,10 @@
 
 ### TestID: userInvalidChangePassword
 **Preconditions**
->Patient Jedward Dabonem authenticates into iTrust2. Jedward chooses to change his password by entering his current password: `mrspuffis1thiccbih` and entering his new password: `mrkrabsis1rlythiccbih`
+>Patient Jedward Dabonem authenticates into iTrust2.
+
+**Description**
+>Jedward chooses to change his password by entering his current password: `mrspuffis1thiccbih` and entering his new password: `mrkrabsis1rlythiccbih`
 
 **Expected Results**
 >The system displays an error message: `Invalid new password`
