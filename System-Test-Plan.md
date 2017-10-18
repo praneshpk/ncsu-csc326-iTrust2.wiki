@@ -2,6 +2,26 @@ This is the page for our system tests.
 
 Tucker - At least 3 tests for UC10 & UC12. <br/>
 Pranesh - At least 3 tests for UC9 & UC11.
+## UC9 System Tests
+### TestID: addValidPrescription
+**Preconditions**
+>HCP Shelly Vang authenticates into iTrust2. Dr. Vang adds a new prescription with the name: `Percoxanphetamine`, dosage: `60`mg start date: `10/17/2017`, end date: `10/17/2018`, renewals: `0`, NDC code: `63481-062-001`
+**Expected Results**
+>The system displays a message that the prescription was successfully added
+**Actual Results**
+### TestID: updateValidPrescription
+**Preconditions**
+>HCP Shelly Vang authenticates into iTrust2. Dr. Vang selects a pre-existing prescription with the name: `Percoxanphetamine` and renews it.
+**Expected Results**
+>The system displays a message that the prescription was successfully renewed
+**Actual Results**
+### TestID: addInvalidPrescription
+**Preconditions**
+>HCP Shelly Vang authenticates into iTrust2. Dr. Vang adds a new prescription with the name: `Immortality`, dosage: `0`mg, start date: `7/7/7777`, end date: `6/6/6666`, renewals: `0`, NDC code: `42081-012-011`
+**Expected Results**
+>The system displays an error message for the incorrectly formatted fields
+**Actual Results**
+
 
 ## UC10 - Diagnosis
 (these are not my actual tests I am just outlining them.)
