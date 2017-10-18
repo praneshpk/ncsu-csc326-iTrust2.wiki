@@ -6,6 +6,7 @@ Pranesh - At least 3 tests for UC9 & UC11.
 ### TestID: addValidPrescription
 **Preconditions**
 >HCP Shelly Vang authenticates into iTrust2. Dr. Vang adds a new prescription with the name: `Percoxanphetamine`, dosage: `60`mg start date: `10/17/2017`, end date: `10/17/2018`, renewals: `0`, NDC code: `63481-062-001`
+
 **Expected Results**
 >The system displays a message that the prescription was successfully added
 **Actual Results**
