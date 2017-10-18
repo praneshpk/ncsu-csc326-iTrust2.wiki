@@ -11,7 +11,7 @@ Pranesh - At least 3 tests for UC9 & UC11.
 >The system displays a message that the prescription was successfully added
 
 **Actual Results**
->
+> ...
 
 ### TestID: updateValidPrescription
 **Preconditions**
@@ -21,7 +21,7 @@ Pranesh - At least 3 tests for UC9 & UC11.
 >The system displays a message that the prescription was successfully renewed
 
 **Actual Results**
->
+> ...
 
 ### TestID: addInvalidPrescription
 **Preconditions**
@@ -31,7 +31,7 @@ Pranesh - At least 3 tests for UC9 & UC11.
 >The system displays an error message for the incorrectly formatted fields
 
 **Actual Results**
->
+> ...
 
 ## UC10 - Diagnosis
 (these are not my actual tests I am just outlining them.)
