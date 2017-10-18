@@ -31,7 +31,7 @@
 
 ## [UC10 - Diagnoses](UC10-Diagnoses)
 (these are not my actual tests I am just outlining them.)
-### updateICD10Codes
+### TestID: updateICD10Codes
 **Preconditions**
 >Admin Tom Sank is a valid user in iTrust2 and is logged in. `Contusion of right ankle - S90.01` is the ICD-10 code that is in iTrust2.
 
@@ -44,7 +44,7 @@
 **Actual Output**
 >...
 
-### correctlySelectICD10Code
+### TestID: correctlySelectICD10Code
 
 **Precondition**
 >Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2 (with all of her info). `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Bill selects on Sally to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
@@ -58,7 +58,7 @@
 **Actual Output**
 >...
 
-### failsToSelectICD10Code
+### TestID: failsToSelectICD10Code
 
 **Precondition**
 >Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2 (with all of her info). `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Bill selects on Sally to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
@@ -72,7 +72,7 @@
 **Actual Output**
 >...
 
-### patientViewsDiagnosis
+### TestID: patientViewsDiagnosis
 
 **Precondition**
 >The test correctlySelectICD10Code
@@ -122,7 +122,7 @@
 **Preconditions for all tests in this use case**
 >Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2 (with all of her info). Bill selects on Sally to document an office visit for her.
 
-### correctlyChangesPatientPhoneNumber
+### TestID: correctlyChangesPatientPhoneNumber
 
 **Description**
 >Bill changes her phone number to 111-111-1111. He then fills out the rest of the office visit and submits it.
@@ -133,7 +133,7 @@
 **Actual Output**
 >...
 
-### incorrectlyChangesPatientPhoneNumber
+### TestID: incorrectlyChangesPatientPhoneNumber
 
 **Description**
 >Bill changes her phone number to 123-2. He then fills out the rest of the office visit and submits it.
@@ -144,7 +144,7 @@
 **Actual Output**
 >...
 
-### deletesPatientPhoneNumber
+### TestID: deletesPatientPhoneNumber
 
 **Description**
 >Bill erases her phone number. He then fills out the rest of the office visit and submits it.
