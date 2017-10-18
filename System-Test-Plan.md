@@ -50,6 +50,37 @@ Precondition 3: Precondition 2 and Test 2a.
 
 Test 3a. Sally Sue logs in to iTrust2 and views her office visit and diagnosis.
 
+## UC11 System Tests
+### TestID: userValidChangePassword
+**Preconditions**
+>Patient Jedward Dabonem authenticates into iTrust2. Jedward chooses to change his password by entering his current password: `mrspuffis1thiccbih` and entering his new password: `mrkrabsis1thiccbih`
+
+**Expected Results**
+>The system displays a message: `Password has been changed successfully`
+
+**Actual Results**
+> ...
+
+### TestID: resetPasswordLinkSent
+**Preconditions**
+>Patient Jedward Dabonem resets his password from the login screen by entering the email: `jedward.dabonem@tempinbox.com`
+
+**Expected Results**
+>The system displays a message: `A reset link has been sent`
+
+**Actual Results**
+> ...
+
+### TestID: userInvalidChangePassword
+**Preconditions**
+>Patient Jedward Dabonem authenticates into iTrust2. Jedward chooses to change his password by entering his current password: `mrspuffis1thiccbih` and entering his new password: `mrkrabsis1rlythiccbih`
+
+**Expected Results**
+>The system displays an error message: `Invalid new password`
+
+**Actual Results**
+> ...
+
 ## UC12 - Edit Demographics
 
 Precondition 1: Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2 (with all of her info). Bill selects on Sally to document an office visit for her.
