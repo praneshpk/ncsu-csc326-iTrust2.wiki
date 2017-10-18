@@ -1,4 +1,4 @@
-## [UC9 - Prescriptions](UC11-Prescriptions)
+## [UC9 - Prescriptions](UC9-Prescriptions)
 ### TestID: addValidPrescription
 **Preconditions**
 >HCP Shelly Vang authenticates into iTrust2. Dr. Vang adds a new prescription with the name: `Percoxanphetamine`, dosage: `60`mg start date: `10/17/2017`, end date: `10/17/2018`, renewals: `0`, NDC code: `63481-062-001`
@@ -29,7 +29,7 @@
 **Actual Results**
 > ...
 
-## UC10 - Diagnosis
+## [UC10 - Diagnosis](UC10-Diagnosis)
 (these are not my actual tests I am just outlining them.)
 ### updateICD10Codes
 **Preconditions**
