@@ -2,7 +2,7 @@ This is the page for our system tests.
 
 Tucker - At least 3 tests for UC10 & UC12. <br/>
 Pranesh - At least 3 tests for UC9 & UC11.
-## UC9 System Tests
+## [UC9 - Prescriptions](UC11-Prescriptions)
 ### TestID: addValidPrescription
 **Preconditions**
 >HCP Shelly Vang authenticates into iTrust2. Dr. Vang adds a new prescription with the name: `Percoxanphetamine`, dosage: `60`mg start date: `10/17/2017`, end date: `10/17/2018`, renewals: `0`, NDC code: `63481-062-001`
@@ -50,7 +50,7 @@ Precondition 3: Precondition 2 and Test 2a.
 
 Test 3a. Sally Sue logs in to iTrust2 and views her office visit and diagnosis.
 
-## UC11 System Tests
+## [UC11 - Password Functionality](UC11-PasswordFunctionality)
 ### TestID: userValidChangePassword
 **Preconditions**
 >Patient Jedward Dabonem authenticates into iTrust2. Jedward chooses to change his password by entering his current password: `mrspuffis1thiccbih` and entering his new password: `mrkrabsis1thiccbih`
