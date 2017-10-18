@@ -30,7 +30,6 @@
 > ...
 
 ## [UC10 - Diagnoses](UC10-Diagnoses)
-(these are not my actual tests I am just outlining them.)
 ### TestID: updateICD10Codes
 **Preconditions**
 >Admin Tom Sank is a valid user in iTrust2 and is logged in. `Contusion of right ankle - S90.01` is the ICD-10 code that is in iTrust2.
