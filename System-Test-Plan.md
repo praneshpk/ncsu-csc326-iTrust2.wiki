@@ -29,7 +29,7 @@
 **Actual Results**
 > ...
 
-## [UC10 - Diagnosis](UC10-Diagnosis)
+## [UC10 - Diagnoses](UC10-Diagnoses)
 (these are not my actual tests I am just outlining them.)
 ### updateICD10Codes
 **Preconditions**
@@ -117,12 +117,40 @@
 **Actual Results**
 > ...
 
-## UC12 - Edit Demographics
+## [UC12 - Edit Demographics](UC12-EditDemographics)
 
-Precondition 1: Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2 (with all of her info). Bill selects on Sally to document an office visit for her.
+**Preconditions for all tests in this use case**
+>Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2 (with all of her info). Bill selects on Sally to document an office visit for her.
 
-Test 1a. Bill changes her phone number to 111-111-1111. He then fills out the rest of the office visit and submits it. There is a success message displayed.
+### correctlyChangesPatientPhoneNumber
 
-Test 1b. Bill changes her phone number to 123-2. He then fills out the rest of the office visit and submits it. There is an error message that says that the phone number was not entered correctly.
+**Description**
+>Bill changes her phone number to 111-111-1111. He then fills out the rest of the office visit and submits it.
 
-Test 1b. Bill erases her phone number and does not fill in anything in the input box. He then fills out the rest of the office visit and submits it. There is an error message that says that the phone number was not entered.
+**Expected Output**
+> There is a success message displayed.
+
+**Actual Output**
+>...
+
+### incorrectlyChangesPatientPhoneNumber
+
+**Description**
+>Bill changes her phone number to 123-2. He then fills out the rest of the office visit and submits it.
+
+**Expected Output**
+> There is an error message that says that the phone number was not entered correctly.
+
+**Actual Output**
+>...
+
+### deletesPatientPhoneNumber
+
+**Description**
+>Bill erases her phone number. He then fills out the rest of the office visit and submits it.
+
+**Expected Output**
+>There is an error message that says that the phone number was not entered.
+
+**Actual Output**
+>...
