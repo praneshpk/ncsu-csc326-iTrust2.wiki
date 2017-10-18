@@ -46,7 +46,7 @@
 ### TestID: correctlySelectICD10Code
 
 **Precondition**
->Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2 (with all of her info). `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Bill selects on Sally to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
+>Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2. `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Bill selects on Sally to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
 
 **Description**
 >He selects `Superficial frostbite - T33` and submits the office visit.
@@ -60,7 +60,7 @@
 ### TestID: failsToSelectICD10Code
 
 **Precondition**
->Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2 (with all of her info). `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Bill selects on Sally to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
+>Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2. `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Bill selects on Sally to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
 
 **Description**
 >He fails to select an ICD-10 code or a diagnosis and submits the office visit.
