@@ -56,7 +56,7 @@ Test 3a. Sally Sue logs in to iTrust2 and views her office visit and diagnosis.
 >Patient Jedward Dabonem authenticates into iTrust2. Jedward chooses to change his password by entering his current password: `mrspuffis1thiccbih` and entering his new password: `mrkrabsis1thiccbih`
 
 **Expected Results**
->The system displays a message: `Password has been changed successfully`
+>The system displays a success message `Password has been changed successfully`
 
 **Actual Results**
 > ...
@@ -66,7 +66,7 @@ Test 3a. Sally Sue logs in to iTrust2 and views her office visit and diagnosis.
 >Patient Jedward Dabonem resets his password from the login screen by entering the email: `jedward.dabonem@tempinbox.com`
 
 **Expected Results**
->The system displays a message: `A reset link has been sent`
+>The system displays a success message `A reset link has been sent`
 
 **Actual Results**
 > ...
@@ -76,7 +76,7 @@ Test 3a. Sally Sue logs in to iTrust2 and views her office visit and diagnosis.
 >Patient Jedward Dabonem authenticates into iTrust2. Jedward chooses to change his password by entering his current password: `mrspuffis1thiccbih` and entering his new password: `mrkrabsis1rlythiccbih`
 
 **Expected Results**
->The system displays an error message: `Invalid new password`
+>The system displays an error message `Invalid new password`
 
 **Actual Results**
 > ...
