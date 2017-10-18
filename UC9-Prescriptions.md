@@ -30,4 +30,5 @@ The administrator should be able to update the list of NDCs in the system.
 |Dosage | Integer (miligrams) **greater than 0**|
 |Start date| MM/DD/YYYY|
 |End date | MM/DD/YYYY|
-|Number of renewals| Non-negative integer|
+|Number of renewals| Non-negative integer (handled without user input) |
+|NDC Code | 10 digit, 3 segmented code: XXXXX-XXX-XX|
