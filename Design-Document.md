@@ -8,7 +8,7 @@ The admin user will be able to add/delete new ICDCodes which will each correspon
 ## UC11
 Any user will be able to click a change password link from the nav bar. After they enter their current password and new password and click submit, the webpage will post to the saveChangePassword endpoint with the new password. The controller will get the user context and change that user's password to the submitted password.
 If a user forgets their password, they can click the reset password button from the login page. They will enter their username and email address, and if they match, a PasswordResetToken will get created, and a link containing the token string and user id will get sent to the email address. The user will open this email and click the link, and this will post to the validateResetPassword endpoint, which will validate the user and the token. This method will also set the user context to be the current user. From there, the user is taken to a page to enter a new password, which will then be posted to the saveResetPassword method for the password to be changed.
-![PW UML Diagram](https://media.github.ncsu.edu/user/4611/files/8097f9bc-b34e-11e7-93ab-a4879b1e09eb)
+![PW UML Diagram](https://media.github.ncsu.edu/user/4611/files/c5a3f420-b3f3-11e7-9624-147270fa0880)
 ## UC12
 HCP users can modify a patient's demographics when logging an office visit for them. The demographics they give the patient will determine what health metrics they can log for them
 ![edit patient demographcs - page 1](https://media.github.ncsu.edu/user/4621/files/467fd3f4-b3ed-11e7-9b82-8db1745bbc03)
