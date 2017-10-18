@@ -1,7 +1,3 @@
-This is the page for our system tests.
-
-Tucker - At least 3 tests for UC10 & UC12. <br/>
-Pranesh - At least 3 tests for UC9 & UC11.
 ## [UC9 - Prescriptions](UC11-Prescriptions)
 ### TestID: addValidPrescription
 **Preconditions**
@@ -35,20 +31,60 @@ Pranesh - At least 3 tests for UC9 & UC11.
 
 ## UC10 - Diagnosis
 (these are not my actual tests I am just outlining them.)
+### updateICD10Codes
+**Preconditions**
+>Admin Tom Sank is a valid user in iTrust2 and is logged in. `Contusion of right ankle - S90.01` is the ICD-10 code that is in iTrust2.
 
-Precondition 1: Admin Tom Sank is a valid user in iTrust2 and is logged in. "Contusion of right ankle - S90.01" is the ICD-10 code that is in iTrust2.
+**Description**
+>Tom selects to edit the list of ICD-10 codes in the system and adds `Superficial frostbite - T33` and removes ICD-10 code `Contusion of right ankle - S90.01`.
 
-Test 1a. Tom selects to edit the list of ICD-10 codes in the system and adds "Superficial frostbite - T33" and removes ICD-10 code "Contusion of right ankle - S90.01". Tom is shown a success message that the updates were successful in iTrust2.
+**Expected Output**
+>Tom is shown a success message that the updates were successful in iTrust2.
 
-Precondition 2: Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2 (with all of her info). "Superficial frostbite - T33" is the ICD-10 code that is in iTrust2. Bill selects on Sally to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
+**Actual Output**
+>...
 
-Test 2a. He selects "Superficial frostbite - T33" He then submits the office visit and is notified that he office visit was submitted successfully.
+### correctlySelectICD10Code
 
-Test 2b.  He fails to select an ICD-10 code or a diagnosis. He then submits the office visit and is given an error message that an ICD-10 code was not entered.
+**Precondition**
+>Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2 (with all of her info). `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Bill selects on Sally to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
 
-Precondition 3: Precondition 2 and Test 2a.
+**Description**
+>He selects `Superficial frostbite - T33` and submits the office visit.
 
-Test 3a. Sally Sue logs in to iTrust2 and views her office visit and diagnosis.
+**Expected Output**
+>He is notified that he office visit was submitted successfully.
+
+**Actual Output**
+>...
+
+### failsToSelectICD10Code
+
+**Precondition**
+>Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2 (with all of her info). `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Bill selects on Sally to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
+
+**Description**
+>He fails to select an ICD-10 code or a diagnosis and submits the office visit.
+
+**Expected Output**
+>He is given an error message that an ICD-10 code was not entered.
+
+**Actual Output**
+>...
+
+### patientViewsDiagnosis
+
+**Precondition**
+>The test correctlySelectICD10Code
+
+**Description**
+>Sally Sue logs in to iTrust2, clicks view office visit, selects the date her office visit was on, and views her diagnosis.
+
+**Expected Output**
+>Sally is able to view her diagnosis.
+
+**Actual Output**
+>...
 
 ## [UC11 - Password Functionality](UC11-PasswordFunctionality)
 ### TestID: userValidChangePassword
