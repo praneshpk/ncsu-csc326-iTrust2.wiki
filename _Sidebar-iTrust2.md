@@ -6,7 +6,7 @@
   * [Team Goals](Team-Goals)
   * [System Test Plan](System-Test-Plan)
   * [Project Manager Plan](Project-Manager-Plan)
-* [Requirements (Use-case diagram)](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/iTrust2-Requirements)
+* [Requirements / UC diagram](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/iTrust2-Requirements)
   * [UC9 Prescriptions](UC9-Prescriptions)
   * [UC10 Diagnoses](UC10-Diagnoses)
   * [UC11 Password Functionality](UC11-PasswordFunctionality)
