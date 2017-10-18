@@ -1,5 +1,6 @@
 ## [iTrust2](../)
 * [Developer's Guide](https://github.ncsu.edu/engr-csc326-staff/iTrust2-v1/wiki/developers-guide)
+* [Design Document](Design-Document)
 * [System Test Plan](System-Test-Plan)
 * [Project Manager Plan](Project-Manager-Plan)
 * [Requirements](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/iTrust2-Requirements)
