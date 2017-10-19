@@ -27,4 +27,10 @@ A user selects to reset their password from the login screen. The user is sent a
 | New password         | 6-20 characters |
 
 ## 11.7 Acceptance Scenarios
-**Scenario 1: 
+**Scenario 1: Patient changes their password**
+
+Patient Jedward Dabonem authenticates into iTrust2. Jedward chooses to change his password by entering his current password `squidwardrules123`, his new password to `squilliamsunibrow` and again for confirmation. The system displays a message that the password has been changed successfully.
+
+**Scenario 2: Patient resets their password**
+
+Patient Jedward Dabonem selects the reset password link from the iTrust2 login screen. Jedward enters his email `jedward.dabonem@tempinbox.com` into the text field and hits submit. The system displays a message: `A reset link has been sent`. Jedward navigates to his inbox and opens the reset password email from iTrust2 and clicks the link. iTrust prompts for a new password and Jedward enters in `squiddydaddy` and again for confirmation and hits submit. The system displays a message that the password has been successfully reset.
