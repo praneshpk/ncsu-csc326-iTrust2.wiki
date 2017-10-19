@@ -5,12 +5,12 @@
 ### TestID: addValidPrescription
 **Description**
 >Dr. Vang selects to a new prescription with the following information
-* name: `Percoxanphetamine`
+* office visit: `Jedward Dabonem` on `10/17/2017`
+* name: `Percocet`
 * dosage: `60`mg
 * start date: `10/17/2017`
 * end date: `10/17/2018`
 * renewals: `0`
-* patient: `Tony Harley`
 
 **Expected Results**
 >The system displays a message that the prescription was successfully added.
@@ -20,7 +20,7 @@
 
 ### TestID: updateValidPrescription
 **Description**
->Dr. Vang selects to choose a pre-existing prescription with the name: `Percoxanphetamine` for `Jedward Dabonem` and renews it.
+>Dr. Vang selects to choose a pre-existing prescription with the name: `Percocet` for `Jedward Dabonem` and renews it.
 
 **Expected Results**
 >The system displays a message that the prescription was successfully renewed
@@ -31,12 +31,12 @@
 ### TestID: addInvalidPrescription
 **Description**
 >Dr. Vang selects to add a new prescription with the following information
+* office visit: `Jedward Dabonem` on `10/17/2017`
 * name: `Immortality`
 * dosage: `0`mg
 * start date: `7/7/7777`
 * end date: `6/6/6666`
 * renewals: `0`
-* patient :`Tony Harley`
 
 **Expected Results**
 >The system displays an error message for the incorrectly formatted fields
@@ -47,7 +47,7 @@
 ## [UC10 - Diagnoses](UC10-Diagnoses)
 ### TestID: updateICD10Codes
 **Preconditions**
->Admin Tom Sank is a valid user in iTrust2 and is logged in. `Contusion of right ankle - S90.01` is the ICD-10 code that is in iTrust2.
+>Admin Tom Sank is a valid admin in iTrust2 and is logged in. `Contusion of right ankle - S90.01` is the ICD-10 code that is in iTrust2.
 
 **Description**
 >Tom selects to edit the list of ICD-10 codes in the system and adds `Superficial frostbite - T33` and removes ICD-10 code `Contusion of right ankle - S90.01`.
