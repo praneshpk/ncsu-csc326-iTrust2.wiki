@@ -35,7 +35,7 @@ The administrator should be able to update the list of NDCs in the system.
 ## 9.7 Acceptance Scenarios
 Assuming the health metrics / office visit for each scenario has already been created as per [UC8](https://github.ncsu.edu/engr-csc326-staff/iTrust2-v1/wiki/uc8)
 
-**Scenario 1: Add a new prescription for a 4-month-old office visit for a headache **
+**Scenario 1: Add a new prescription for a 4-month-old office visit for a headache**
 
 HCP Shelly Vang authenticates into iTrust2. Dr. Vang selects office visit from 10/1/2017 for Brynn McClain. Dr. Vang selects `Tylenol` from dropdown, dosage as `100`mg, start date as `10/1/2017`, end date as `1/1/2018`. The system displays a message that the prescription was added successfully.
 
