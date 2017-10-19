@@ -1,20 +1,27 @@
 ## [UC9 - Prescriptions](UC9-Prescriptions)
 **Preconditions for all tests**
->HCP Shelly Vang exists and authenticates into iTrust2. 
+>HCP Shelly Vang exists and authenticates into iTrust2. Patient Tony Harley exists in iTrust2.
 
 ### TestID: addValidPrescription
 **Description**
->Dr. Vang adds a new prescription with the name: `Percoxanphetamine`, dosage: `60`mg start date: `10/17/2017`, end date: `10/17/2018`, renewals: `0`, NDC code: `63481-062-001`
+>Dr. Vang adds a new prescription with the following information
+* name: `Percoxanphetamine`
+* dosage: `60`mg
+* start date: `10/17/2017`
+* end date: `10/17/2018`
+* renewals: `0`
+* NDC code: `63481-062-001`
+* patient: `Tony Harley`
 
 **Expected Results**
->The system displays a message that the prescription was successfully added
+>The system displays a message that the prescription was successfully added.
 
 **Actual Results**
 > ...
 
 ### TestID: updateValidPrescription
 **Description**
->Dr. Vang selects a pre-existing prescription with the name: `Percoxanphetamine` and renews it.
+>Dr. Vang selects a pre-existing prescription with the name: `Percoxanphetamine` for `Tony Harley` and renews it.
 
 **Expected Results**
 >The system displays a message that the prescription was successfully renewed
@@ -24,7 +31,14 @@
 
 ### TestID: addInvalidPrescription
 **Description**
->Dr. Vang adds a new prescription with the name: `Immortality`, dosage: `0`mg, start date: `7/7/7777`, end date: `6/6/6666`, renewals: `0`, NDC code: `42081-012-011`
+>Dr. Vang adds a new prescription with the following information
+* name: `Immortality`
+* dosage: `0`mg
+* start date: `7/7/7777`
+* end date: `6/6/6666`
+* renewals: `0`
+* NDC code: `42081-012-011`
+* patient :`Tony Harley`
 
 **Expected Results**
 >The system displays an error message for the incorrectly formatted fields
