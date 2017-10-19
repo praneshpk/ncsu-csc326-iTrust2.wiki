@@ -39,7 +39,7 @@
 * renewals: `0`
 
 **Expected Results**
->The system displays an error message for the incorrectly formatted fields
+>The system displays an error message for the incorrectly formatted fields and nonexistent name in database
 
 **Actual Results**
 > ...
