@@ -33,4 +33,8 @@ Patient Jedward Dabonem authenticates into iTrust2. Jedward chooses to change hi
 
 **Scenario 2: Patient resets their password**
 
-Patient Jedward Dabonem selects the reset password link from the iTrust2 login screen. Jedward enters his email `jedward.dabonem@tempinbox.com` into the text field and hits submit. The system displays a message: `A reset link has been sent`. Jedward navigates to his inbox and opens the reset password email from iTrust2 and clicks the link. iTrust prompts for a new password and Jedward enters in `squiddydaddy` and again for confirmation and hits submit. The system displays a message that the password has been successfully reset.
+Patient Jedward Dabonem selects the reset password link from the iTrust2 login screen. Jedward enters his email `jedward.dabonem@tempinbox.com` into the text field and hits submit. The system displays a message: `A reset link has been sent`. Jedward navigates to his inbox and opens the reset password email from iTrust2 and clicks the link. iTrust prompts for a new password, and Jedward enters in `squiddydaddy`, again for confirmation and hits submit. The system displays a message that the password has been successfully reset.
+
+**Scenario 3: HCP changes their password**
+
+HCP Shelly Vang authenticates into iTrust2. Dr. Vang chooses to change her password by entering her current password `bigpharmarules`, her new password to `smallpharmarules2` and again for confirmation. The system displays a message that the password has been changed successfully.
