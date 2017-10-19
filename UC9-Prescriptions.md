@@ -26,7 +26,7 @@ The administrator should be able to update the list of NDCs in the system.
 ## 9.6 Data Format
 | Field | Format |
 |-------|-------|
-|Name | String |
+|Name | String (pre-determined from dropdown) |
 |Dosage | Integer (miligrams) **greater than 0**|
 |Start date| MM/DD/YYYY|
 |End date | MM/DD/YYYY|
