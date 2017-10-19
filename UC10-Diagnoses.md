@@ -42,4 +42,4 @@ Taken from [here.](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd
 [List of ICD-10 codes.](http://www.icd10data.com/ICD10CM/Codes)
 
 ## 10.7 Acceptance scenarios
-**Scenario 1 :: **
+### Scenario 1 :: 
