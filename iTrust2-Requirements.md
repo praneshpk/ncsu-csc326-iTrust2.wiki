@@ -5,7 +5,7 @@ Links to each use case requirements:
   * [UC12 Edit Demographics (HCP)](UC12-EditDemographics)
 
 Use Case Diagram:
-![Diagram](https://media.github.ncsu.edu/user/4611/files/6b4088ec-af5a-11e7-8fa4-6bba4e037011)
+![use case diagram - page 1 1](https://media.github.ncsu.edu/user/4611/files/959234b8-b4d9-11e7-8784-f8ae8c54ba94)
 
 Description of Diagram:
 The HCP begins executing the scenario in the document office visit use case, then has the option of executing any combination of add prescription, update patient demographics, and add diagnoses use cases.
