@@ -1,11 +1,11 @@
 ## [UC9 - Prescriptions](UC9-Prescriptions)
 **Preconditions for all tests**
->HCP Shelly Vang exists and authenticates into iTrust2. Patient Tony Harley exists in iTrust2.
+>HCP Shelly Vang exists and authenticates into iTrust2. Patient Jedward Dabonem exists in iTrust2.
 
 ### TestID: addValidPrescription
 **Description**
 >Dr. Vang selects to a new prescription with the following information
-* name: `Percocet`
+* name: `Percoxanphetamine`
 * dosage: `60`mg
 * start date: `10/17/2017`
 * end date: `10/17/2018`
@@ -20,7 +20,7 @@
 
 ### TestID: updateValidPrescription
 **Description**
->Dr. Vang selects to choose a pre-existing prescription with the name: `Percoxanphetamine` for `Tony Harley` and renews it.
+>Dr. Vang selects to choose a pre-existing prescription with the name: `Percoxanphetamine` for `Jedward Dabonem` and renews it.
 
 **Expected Results**
 >The system displays a message that the prescription was successfully renewed
@@ -61,7 +61,7 @@
 ### TestID: correctlySelectICD10Code
 
 **Precondition**
->Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2. `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Bill selects Sally to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
+>HCP Shelly Vang is a registered HCP in iTrust2 and is logged in. Jedward Dabonem is a register patient in iTrust2. `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Dr. Vang selects Jedward to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
 
 **Description**
 >He selects `Superficial frostbite - T33` and submits the office visit.
@@ -75,7 +75,7 @@
 ### TestID: failsToSelectICD10Code
 
 **Precondition**
->Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2. `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Bill selects Sally to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
+>HCP Shelly Vang is a registered HCP in iTrust2 and is logged in. Jedward Dabonem is a register patient in iTrust2. `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Dr. Vang selects Jedward to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
 
 **Description**
 >He fails to select an ICD-10 code or a diagnosis and submits the office visit.
@@ -92,10 +92,10 @@
 >The test correctlySelectICD10Code
 
 **Description**
->Sally Sue logs in to iTrust2, clicks to view office visit, selects the date her office visit was on, and views her diagnosis.
+>Jedward Dabonem logs in to iTrust2, clicks to view office visit, selects the date his office visit was on, and views his diagnosis.
 
 **Expected Output**
->Sally is able to view her diagnosis.
+>Jedward Dabonem is able to view his diagnosis.
 
 **Actual Output**
 >...
@@ -143,12 +143,12 @@
 ## [UC12 - Edit Demographics](UC12-EditDemographics)
 
 **Preconditions for all tests in this use case**
->Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2. Bill selects Sally to document an office visit for her.
+>HCP Shelly Vang is a registered HCP in iTrust2 and is logged in. Jedward Dabonem is a register patient in iTrust2. Dr. Vang selects Jedward to document an office visit for him.
 
 ### TestID: correctlyChangesPatientPhoneNumber
 
 **Description**
->Bill changes her phone number to 111-111-1111. He then fills out the rest of the office visit and submits it.
+>Dr. Vang changes her phone number to 111-111-1111. She then fills out the rest of the office visit and submits it.
 
 **Expected Output**
 > There is a success message displayed.
@@ -159,7 +159,7 @@
 ### TestID: incorrectlyChangesPatientPhoneNumber
 
 **Description**
->Bill changes her phone number to 123-2. He then fills out the rest of the office visit and submits it.
+>Dr. Vang changes her phone number to 123-2. She then fills out the rest of the office visit and submits it.
 
 **Expected Output**
 > There is an error message that says that the phone number was not entered correctly.
@@ -170,7 +170,7 @@
 ### TestID: deletesPatientPhoneNumber
 
 **Description**
->Bill erases her phone number. He then fills out the rest of the office visit and submits it.
+>Dr. Vang erases her phone number. Her then fills out the rest of the office visit and submits it.
 
 **Expected Output**
 >There is an error message that says that the phone number was not entered.
