@@ -23,7 +23,7 @@ An admin can update the list of ICD-10 codes and associated diagnoses in the iTr
 | 1000              | Add a diagnosis | HCP | Patient | Create | Yes |
 | 1001              | View a diagnosis | HCP | Patient | View | No|
 | 1002              | View a diagnosis | Patient | HCP | View | Yes |
-| 1003              | Update IDC-10 codes | Admin | none | Edit | No |
+| 1003              | Update ICD-10 codes | Admin | none | Edit | No |
 
 ## 10.6 Data Format
 
