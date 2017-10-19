@@ -105,16 +105,6 @@
 **Actual Results**
 > ...
 
-### TestID: resetPasswordLinkSent
-**Description**
->Patient Jedward Dabonem resets his password from the login screen by entering the email: `jedward.dabonem@tempinbox.com`
-
-**Expected Results**
->The system displays a success message: `A reset link has been sent`
-
-**Actual Results**
-> ...
-
 ### TestID: userInvalidChangePassword
 **Preconditions**
 >Patient Jedward Dabonem authenticates into iTrust2.
@@ -128,10 +118,20 @@
 **Actual Results**
 > ...
 
+### TestID: resetPasswordLinkSent
+**Description**
+>Patient Jedward Dabonem resets his password from the login screen by entering the email: `jedward.dabonem@tempinbox.com`
+
+**Expected Results**
+>The system displays a success message: `A reset link has been sent`
+
+**Actual Results**
+> ...
+
 ## [UC12 - Edit Demographics](UC12-EditDemographics)
 
 **Preconditions for all tests in this use case**
->Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2 (with all of her info). Bill selects on Sally to document an office visit for her.
+>Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2. Bill selects on Sally to document an office visit for her.
 
 ### TestID: correctlyChangesPatientPhoneNumber
 
