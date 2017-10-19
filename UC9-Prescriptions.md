@@ -9,7 +9,7 @@ The patient should be to view their current and past prescriptions and informati
 The administrator should be able to update the list of NDCs in the system.
 
 ## 9.3 Sub-flows
-* [S1] An HCP enters the name of the prescription in a text field, the dosage in milligrams, the start date of the prescription, end date, the number of renewals during that time frame, and the patient that it is for. The HCP selects the National Drug Code (NDC) from a searchable dropdown and submits the prescription [A1]. A success message is displayed.
+* [S1] An HCP enters the name of the prescription from a searchable dropdown, the dosage in milligrams, the start date of the prescription, end date, the number of renewals during that time frame, and the patient that it is for and submits the prescription [A1]. A success message is displayed.
 * [S2] An HCP selects the office visit to associate the prescription with from a dropdown
 
 ## 9.4 Alternative Flows
@@ -31,4 +31,3 @@ The administrator should be able to update the list of NDCs in the system.
 |Start date| MM/DD/YYYY|
 |End date | MM/DD/YYYY|
 |Number of renewals| Non-negative integer (handled without user input) |
-|NDC Code | 10 digit, 3 segmented code: XXXXX-XXX-XX|
