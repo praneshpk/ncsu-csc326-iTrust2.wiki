@@ -4,7 +4,7 @@
 
 ### TestID: addValidPrescription
 **Description**
->Dr. Vang adds a new prescription with the following information
+>Dr. Vang selects to a new prescription with the following information
 * name: `Percoxanphetamine`
 * dosage: `60`mg
 * start date: `10/17/2017`
@@ -21,7 +21,7 @@
 
 ### TestID: updateValidPrescription
 **Description**
->Dr. Vang selects a pre-existing prescription with the name: `Percoxanphetamine` for `Tony Harley` and renews it.
+>Dr. Vang selects to choose a pre-existing prescription with the name: `Percoxanphetamine` for `Tony Harley` and renews it.
 
 **Expected Results**
 >The system displays a message that the prescription was successfully renewed
@@ -31,7 +31,7 @@
 
 ### TestID: addInvalidPrescription
 **Description**
->Dr. Vang adds a new prescription with the following information
+>Dr. Vang selects to add a new prescription with the following information
 * name: `Immortality`
 * dosage: `0`mg
 * start date: `7/7/7777`
@@ -63,7 +63,7 @@
 ### TestID: correctlySelectICD10Code
 
 **Precondition**
->Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2. `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Bill selects on Sally to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
+>Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2. `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Bill selects Sally to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
 
 **Description**
 >He selects `Superficial frostbite - T33` and submits the office visit.
@@ -77,7 +77,7 @@
 ### TestID: failsToSelectICD10Code
 
 **Precondition**
->Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2. `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Bill selects on Sally to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
+>Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2. `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Bill selects Sally to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
 
 **Description**
 >He fails to select an ICD-10 code or a diagnosis and submits the office visit.
@@ -94,7 +94,7 @@
 >The test correctlySelectICD10Code
 
 **Description**
->Sally Sue logs in to iTrust2, clicks view office visit, selects the date her office visit was on, and views her diagnosis.
+>Sally Sue logs in to iTrust2, clicks to view office visit, selects the date her office visit was on, and views her diagnosis.
 
 **Expected Output**
 >Sally is able to view her diagnosis.
@@ -111,7 +111,7 @@
 >Patient Jedward Dabonem authenticates into iTrust2.
 
 **Description**
->Jedward chooses to change his password by entering his current password: `mrspuffis1thiccbih` and entering his new password: `mrkrabsis1thiccbih`
+>Jedward selects to change his password by entering his current password: `mrspuffis1thiccbih` and entering his new password: `mrkrabsis1thiccbih`
 
 **Expected Results**
 >The system displays a success message: `Password has been changed successfully`
@@ -124,7 +124,7 @@
 >Patient Jedward Dabonem authenticates into iTrust2.
 
 **Description**
->Jedward chooses to change his password by entering his current password: `mrspuffis1thiccbih` and entering his new password: `mrkrabsis1rlythiccbih`
+>Jedward selects to change his password by entering his current password: `mrspuffis1thiccbih` and entering his new password: `mrkrabsis1rlythiccbih`
 
 **Expected Results**
 >The system displays an error message: `Invalid new password`
@@ -134,7 +134,7 @@
 
 ### TestID: resetPasswordLinkSent
 **Description**
->Patient Jedward Dabonem resets his password from the login screen by entering the email: `jedward.dabonem@tempinbox.com`
+>Patient Jedward Dabonem selects to reset his password from the login screen by entering the email: `jedward.dabonem@tempinbox.com`
 
 **Expected Results**
 >The system displays a success message: `A reset link has been sent`
@@ -145,7 +145,7 @@
 ## [UC12 - Edit Demographics](UC12-EditDemographics)
 
 **Preconditions for all tests in this use case**
->Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2. Bill selects on Sally to document an office visit for her.
+>Bill Bay is a registered HCP in iTrust2 and is logged in. Sally Sue is a register patient in iTrust2. Bill selects Sally to document an office visit for her.
 
 ### TestID: correctlyChangesPatientPhoneNumber
 
