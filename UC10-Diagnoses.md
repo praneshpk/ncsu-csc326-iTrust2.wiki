@@ -40,3 +40,6 @@ Examples: <br/>
 Taken from [here.](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwjomZC0rvbWAhXJbSYKHYbaBIIQFggqMAE&url=https%3A%2F%2Fwww.cms.gov%2FMedicare%2FCoding%2FICD10%2Fdownloads%2FICD-10Overview.pdf&usg=AOvVaw2WX6e8poxe-N5EBfHZYUNi)
 
 [List of ICD-10 codes.](http://www.icd10data.com/ICD10CM/Codes)
+
+## 10.7 Acceptance scenarios
+**Scenario 1 :: **
