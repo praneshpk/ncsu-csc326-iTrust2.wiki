@@ -5,12 +5,11 @@
 ### TestID: addValidPrescription
 **Description**
 >Dr. Vang selects to a new prescription with the following information
-* name: `Percoxanphetamine`
+* name: `Percocet`
 * dosage: `60`mg
 * start date: `10/17/2017`
 * end date: `10/17/2018`
 * renewals: `0`
-* NDC code: `63481-062-001`
 * patient: `Tony Harley`
 
 **Expected Results**
@@ -37,7 +36,6 @@
 * start date: `7/7/7777`
 * end date: `6/6/6666`
 * renewals: `0`
-* NDC code: `42081-012-011`
 * patient :`Tony Harley`
 
 **Expected Results**
