@@ -2,19 +2,19 @@
 An HCP, Patient, or Admin is a registered user of the iTrust2 Medical Records system. The user has authenticated themselves in the iTrust2 Medical Records system. The HCP has begun documenting an office visit for a patient and has filled out the general information and the basic health metrics.
 
 ## 10.2 Main Flow
-The HCP can enter a diagnosis and the corresponding ICD-10 codes [S1].
+The HCP has the option to enter a diagnosis and the corresponding ICD-10 codes [S1].
 
 A patient can view their current and past diagnosis and ICD-10 codes.
 
 An admin can update the list of ICD-10 codes and associated diagnoses in the iTrust2 system [S2].
 
 ## 10.3 Sub-flows
- * [S1] The HCP selects a diagnosis and an ICD-10 code from the dropdown list and after other information is entered, clicks submit [E1].
- * [S2] An admin user enters an ICD-10 code and a name for the diagnosis and clicks add [E2].
+ * [S1] The HCP enters an ICD-10 code from the dropdown list and after other information is entered, clicks submit.
+ * [S2] The HCP doesn't enter an ICD-10 code from the dropdown list and after other information is entered, clicks submit.
+ * [S2] An admin user enters an ICD-10 code and a name for the diagnosis and clicks add [E1].
 
 ## 10.4 Alternative Flows
- * [E1] The HCP doesn't select an ICD-10 for the office visit. An error message is displayed.
- * [E2] The entered ICD-10 code does not follow the specified format. An error message is displayed.
+ * [E1] The entered ICD-10 code does not follow the specified format. An error message is displayed.
 
 ## 10.5 Logging
 
