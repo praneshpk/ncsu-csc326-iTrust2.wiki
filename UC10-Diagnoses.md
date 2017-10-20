@@ -43,11 +43,11 @@ Taken from [here.](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd
 
 ## 10.7 Acceptance scenarios
 
-### Scenario 1 :: Updating the ICD-10 codes.
+** Scenario 1 :: Updating the ICD-10 codes **
 Admin Tom Sank authenticates into iTrust2. He selects to update the list of ICD-10 codes. He adds code 'A27.0' which is Leptospirosis icterohemorrhagica but then removes it. He then adds 'T33' which is Superficial Frostbite. He is shown a success message that the changes were made.
 
-### Scenario 2 :: Adding a diagnosis for a patient
+** Scenario 2 :: Adding a diagnosis for a patient **
 HCP Shelly Vang authenticates into iTrust2. Dr. Vang chooses to document a new office visit for Brynn McClain (born May 1, 1997) on October 1, 2017 at Central Hospital with the note, "Brynn's fingers look blue. Not good". Dr. Vang enters Brynn's as 124.3lbs, height as 62.3in, blood pressure of 110/75 mmHg, household smoking status of "non-smoking household", a patient smoking status of "3 - Former smoker", HDL as 65, LDL as 102, and Triglycerides as 147. Dr. Vang selects the ICD-10 code of 'T33', which is Superficial Frostbite. The system displays a message that the office visit details were updated successfully.
 
-### Scenario 3 :: Patient views diagnosis
+** Scenario 3 :: Patient views diagnosis **
 Patient Jimmy John authenticates into iTrust2. He then selects to view that office visit on 11/11/2017 and is able to successfully see that he was diagnosed with Superficial Frostbite.
