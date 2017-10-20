@@ -27,7 +27,6 @@ An admin can update the list of ICD-10 codes and associated diagnoses in the iTr
 
 ## 10.6 Data Format
 
-**ICD-10-CM Diagnoses Code format:**  
 | Attribute | Value Type or Value |
 |-----------|---------------------|
 | # of digits | 3–7 |
