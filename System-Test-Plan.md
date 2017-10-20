@@ -1,15 +1,33 @@
+## System instructions
+Start the server and pull up iTrust2.
+
 ## [UC9 - Prescriptions](UC9-Prescriptions)
 **Preconditions for all tests**
 >HCP Shelly Vang exists and authenticates into iTrust2. Patient Jedward Dabonem exists in iTrust2.
 
 ### TestID: addValidPrescription
 **Description**
->Dr. Vang selects to a new prescription with the following information
-* office visit: `Jedward Dabonem` on `10/17/2017`
+>Dr. Vang selects to document an office visit for Jedward Dabonem on 10/17/2017. During the office visit he adds a new prescription with the following information:
 * name: `Percocet`
 * dosage: `60`mg
 * start date: `10/17/2017`
 * end date: `10/17/2018`
+* renewals: `0`
+
+**Expected Results**
+>The system displays a message that the office visit was successfully added.
+
+**Actual Results**
+> ...
+
+### TestID: updateValidPrescription
+**Description**
+>Dr. Vang selects to prescribe medication with the following information:
+* patinent: `Jedward Dabonem`
+* name: `Percocet`
+* dosage: `60`mg
+* start date: `10/20/2017`
+* end date: `10/20/2018`
 * renewals: `0`
 
 **Expected Results**
@@ -18,20 +36,10 @@
 **Actual Results**
 > ...
 
-### TestID: updateValidPrescription
-**Description**
->Dr. Vang selects to choose a pre-existing prescription with the name: `Percocet` for `Jedward Dabonem` and renews it.
-
-**Expected Results**
->The system displays a message that the prescription was successfully renewed
-
-**Actual Results**
-> ...
-
 ### TestID: addInvalidPrescription
 **Description**
->Dr. Vang selects to add a new prescription with the following information
-* office visit: `Jedward Dabonem` on `10/17/2017`
+>Dr. Vang selects to prescribe medication with the following information
+* patient: `Jedward Dabonem`
 * name: `Immortality`
 * dosage: `0`mg
 * start date: `7/7/7777`
@@ -61,27 +69,13 @@
 ### TestID: correctlySelectICD10Code
 
 **Precondition**
->HCP Shelly Vang is a registered HCP in iTrust2 and is logged in. Jedward Dabonem is a register patient in iTrust2. `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Dr. Vang selects Jedward to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
+>HCP Shelly Vang is a registered HCP in iTrust2 and is logged in. Jedward Dabonem is a register patient in iTrust2. `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Dr. Vang selects Jedward to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics that are in the appropriate format (refer to use cases).
 
 **Description**
 >He selects `Superficial frostbite - T33` and submits the office visit.
 
 **Expected Output**
 >He is notified that he office visit was submitted successfully.
-
-**Actual Output**
->...
-
-### TestID: failsToSelectICD10Code
-
-**Precondition**
->HCP Shelly Vang is a registered HCP in iTrust2 and is logged in. Jedward Dabonem is a register patient in iTrust2. `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Dr. Vang selects Jedward to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics.
-
-**Description**
->He fails to select an ICD-10 code or a diagnosis and submits the office visit.
-
-**Expected Output**
->He is given an error message that an ICD-10 code was not entered.
 
 **Actual Output**
 >...
