@@ -58,7 +58,7 @@ Start the server and pull up iTrust2.
 >Admin Tom Sank is a valid admin in iTrust2 and is logged in. `Contusion of right ankle - S90.01` is the ICD-10 code that is in iTrust2.
 
 **Description**
->Tom selects to edit the list of ICD-10 codes in the system and adds `Superficial frostbite - T33` and removes ICD-10 code `Contusion of right ankle - S90.01`.
+>Tom selects to edit the list of ICD-10 codes in the system and adds `Superficial frostbite - T33`.
 
 **Expected Output**
 >Tom is shown a success message that the updates were successful in iTrust2.
