@@ -61,7 +61,7 @@
 | Project Manager Plan       | 0         | 4       | crestrof          | 1 hr          |   2 hr      |
 | System Test Plan           | 0         | 5       | jtwall3 & pkamala | 3 hrs         |   2 hr      |
 | GitHub Setup               | 0         | 6       | jtwall3           | 30 min        |   30 min    |
-| Jenkins Executor Setup     | 0         | 7       | crestrof          | 30 min        |             |
+| Jenkins Executor Setup     | 0         | 7       | crestrof          | 30 min        |   1 hr      |
 | Team Check-in              | 0         | 8       | All               | 10 min        |  10 min     |
 | Create design document     | 0         | 9       | wjglas & ksmitch3 | 1 hr          |  2 hr       |
 
