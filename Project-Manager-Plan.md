@@ -11,39 +11,39 @@
   * Process Leader - Pranesh
 
 * **Iteration 1A:**
-  * Team Leader - Tucker
-  * Development Leader - Will
-  * Planning Leader - Cameron
-  * QA Leader - Pranesh
-  * Process Leader - Kat
+  * Team Leader - Pranesh
+  * Development Leader - Cameron
+  * Planning Leader - Tucker
+  * QA Leader - Kat
+  * Process Leader - Will
 
 * **Iteration 1B:**
-  * Team Leader - 
-  * Development Leader - 
-  * Planning Leader - 
-  * QA Leader - 
-  * Process Leader - 
+  * Team Leader - Will
+  * Development Leader - Pranesh
+  * Planning Leader - Cameron
+  * QA Leader - Tucker
+  * Process Leader - Kat
 
 * **Iteration 2A:**
-  * Team Leader - 
-  * Development Leader - 
-  * Planning Leader - 
-  * QA Leader - 
-  * Process Leader - 
+  * Team Leader - Kat
+  * Development Leader - Will
+  * Planning Leader - Pranesh
+  * QA Leader - Cameron
+  * Process Leader - Tucker
 
 * **Iteration 2B:**
-  * Team Leader - 
-  * Development Leader - 
-  * Planning Leader - 
-  * QA Leader - 
-  * Process Leader - 
+  * Team Leader - Tucker
+  * Development Leader - Kat
+  * Planning Leader - Will
+  * QA Leader - Pranesh
+  * Process Leader - Cameron
 
 * **Delivery:**
-  * Team Leader - 
-  * Development Leader - 
-  * Planning Leader - 
-  * QA Leader - 
-  * Process Leader - 
+  * Team Leader - Cameron
+  * Development Leader - Tucker
+  * Planning Leader - Kat
+  * QA Leader - Will
+  * Process Leader - Pranesh 
 
 ## Process Plan
 * A branch will be created for each of the main use cases being added. From there, a sub branch will be created as needed in each situation. One situation may require a branch for the front-end and a branch for the back-end.
