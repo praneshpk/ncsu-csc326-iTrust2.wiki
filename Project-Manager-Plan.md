@@ -5,17 +5,17 @@
 ## Team Roles
 * **Iteration 0:**
   * Team Leader - Cameron
-  * Development Leader - Will
+  * Development Leader - Tucker
   * Planning Leader - Kat
-  * QA Leader - Tucker
+  * QA Leader - Will
   * Process Leader - Pranesh
 
 * **Iteration 1A:**
-  * Team Leader - 
-  * Development Leader - 
-  * Planning Leader - 
-  * QA Leader - 
-  * Process Leader - 
+  * Team Leader - Tucker
+  * Development Leader - Will
+  * Planning Leader - Cameron
+  * QA Leader - Pranesh
+  * Process Leader - Kat
 
 * **Iteration 1B:**
   * Team Leader - 
@@ -46,8 +46,8 @@
   * Process Leader - 
 
 ## Process Plan
-* Each team member will create their own branch off of development for each issue they are working on. This will allow easy merges, and allow other team members to view the specific changes for the issue being fixed.
-* Code reviews will be conducted on each issue's branch before merging into the development branch.
+* A branch will be created for each of the main use cases being added. From there, a sub branch will be created as needed in each situation. One situation may require a branch for the front-end and a branch for the back-end.
+* Code reviews will be conducted on each branch before merging into the development branch.
 * Once a week, the process leader will request everyone's approval for a large merge into master. This will only be done off of a green development build and with everyone's approval.
 
 ## Development Plan
@@ -72,7 +72,18 @@
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
-| Task                   |           |         |          |               |             |
+| Requirements and System Test Inspection |   1A      |  10     |  All     |   20 min      |  20 min       |
+| Team Check-in with Manager |   1A      |  10     |  All     |   20 min      |  20 min       |
+| Iteration Design |   1A      |  10     |  All     |   20 min      |  20 min       |
+| Cucumber Acceptance Features |   1A      |  10     |  All     |   20 min      |  20 min       |
+| Iteration Development |   1A      |  10     |  All     |   20 min      |  20 min       |
+| Update Project Manager Wiki |   1A      |  10     |  All     |   20 min      |  20 min       |
+| Create Acceptance Scenarios for UC9 |   1A      |  10     |  All     |   20 min      |  20 min       |
+| Create Acceptance Scenarios for UC9 |   1A      |  10     |  All     |   20 min      |  20 min       |
+|  |   1A      |  10     |  All     |   20 min      |  20 min       |
+|  |   1A      |  10     |  All     |   20 min      |  20 min       |
+|  |   1A      |  10     |  All     |   20 min      |  20 min       |
+|  |   1A      |  10     |  All     |   20 min      |  20 min       |
 
 <h3> Iteration 1B </h3>
 
