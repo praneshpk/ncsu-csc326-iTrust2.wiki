@@ -69,7 +69,7 @@ Start the server and pull up iTrust2.
 ### TestID: correctlySelectICD10Code
 
 **Precondition**
->HCP Shelly Vang is a registered HCP in iTrust2 and is logged in. Jedward Dabonem is a register patient in iTrust2. `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Dr. Vang selects Jedward to document an office visit for her. Does not edit demographic information and enters other general info about the office visit and her basic health metrics that are in the appropriate format (refer to use cases).
+>HCP Shelly Vang is a registered HCP in iTrust2 and is logged in. Jedward Dabonem is a register patient in iTrust2. `Superficial frostbite - T33` is the ICD-10 code that is in iTrust2. Dr. Vang selects Jedward to document an office visit for him. Dr. Shelly then fills in appropriate information for the general information and the basic health metrics (refer to use cases for appropriate format).
 
 **Description**
 >He selects `Superficial frostbite - T33` and submits the office visit.
