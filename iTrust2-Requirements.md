@@ -1,10 +1,21 @@
-Links to each use case requirements:
+### Overview:
+
+### Glossary:
+
+### Functional Requirement Links:
   * [UC9 Prescriptions](UC9-Prescriptions)
   * [UC10 Diagnoses](UC10-Diagnoses)
   * [UC11 Password Functionality](UC11-PasswordFunctionality)
   * [UC12 Edit Demographics (HCP)](UC12-EditDemographics)
 
-Use Case Diagram:
+### Non-Functional Requirements:
+  * **Reliability** - The software needs to be available at all times because of the importance of healthcare systems.
+  * **Security** - The data stored within the databases should only be able to be accessed by the healthcare workers who need it.
+  * **Usability** - The user interfaces should be simple to use to allow workers to focus more on the patients than trying to work the software.
+
+### Constraints:
+
+### Use Case Diagram:
 ![use case diagram - page 1 1](https://media.github.ncsu.edu/user/4611/files/959234b8-b4d9-11e7-8784-f8ae8c54ba94)
 
 Description of Diagram:
@@ -13,3 +24,4 @@ The HCP begins executing the scenario in the document office visit use case, the
 The patient begins executing the view office visit scenario and has the option to execute the view diagnoses scenario in the diagnoses use case. The patient can also execute the scenario to view prescriptions.
 
 Any user can execute the change password use case.
+
