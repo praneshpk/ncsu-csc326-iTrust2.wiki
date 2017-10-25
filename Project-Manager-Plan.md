@@ -95,6 +95,8 @@
 | Add Design Decisions to Design Document |   1A      |  30     |  wjglas          |   1 hr        |  1 hr         |
 | HTML Pages / Wireframing (dup. of 29)   |   1A      |  31     |jtwall3 & pkamala |   0 hr        |   0 hr        |
 
+![Burndown Chart](https://media.github.ncsu.edu/user/3797/files/93bcafa6-b975-11e7-917c-7260c82ef22d)
+
 
 <h3> Iteration 1B </h3>
 
