@@ -9,6 +9,11 @@ Below includes multiple sections:
  - Constraints explain how the updates will be made at a very high level.
 
 ### Glossary:
+  * Use-case: A single functionality that is included as part of the software. This use-case can be performed in multiple ways, however it should be one common functionality.
+  * Functional Requirement: Requirements that specify a function that a  system or system component must be able to perform
+  * Non-functional Requirement: Not specifically concerned with the functionality of a system but place restrictions on the product being developed.
+  * Constraint: Not user‐visible; imposed by the client that restricts the implementation of the system or the development process.
+  * ICD-10 Code: Used by physicians and other healthcare providers to classify and code all diagnoses, symptoms and procedures recorded in conjunction with hospital care in the United States.
 
 ### Functional Requirement Links:
   * [UC9 Prescriptions](UC9-Prescriptions)
