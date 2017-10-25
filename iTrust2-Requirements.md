@@ -14,6 +14,9 @@
   * **Usability** - The user interfaces should be simple to use to allow workers to focus more on the patients than trying to work the software.
 
 ### Constraints:
+  * The software will be implemented with a Java backend which will interact with the frontend using the Spring MVC platform.
+  * Tests will be written using Selenium and Cucumber.
+  * The updated functionality given in the requirements will need to be completed by November 21st.
 
 ### Use Case Diagram:
 ![use case diagram - page 1 1](https://media.github.ncsu.edu/user/4611/files/959234b8-b4d9-11e7-8784-f8ae8c54ba94)
