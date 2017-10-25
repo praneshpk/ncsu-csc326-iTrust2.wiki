@@ -24,15 +24,16 @@ Add diagnosis to office visit
 **index.html** [(wireframe)](https://wireframe.cc/CP25X4)
 - Add a 'Forgot your password' link
 
-**[user]/ChangePassword.html**
-- Change your password page
-
-**ResetPassword.html**
+**ResetPassword.html** [(wireframe)](https://wireframe.cc/xiBz8U)
 - Reset password page
 - Has email field
 
-**ChangePassword.html?t=[randomtokenfromemail]**
+**[user]/ChangePassword.html** [(wireframe)](https://wireframe.cc/uXkpri)
+- Change your password page
+
+**ChangePassword.html?t=[randomtokenfromemail]** [(wireframe)](https://wireframe.cc/uXkpri)
 - Change password page from email
+
 
 ## UC12  
 **HCP/DocumentOfficeVisit.html**[(wireframe)](https://wireframe.cc/sdhMuN)  
