@@ -1,5 +1,3 @@
-[Cucumber Features](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Cucumber-Feature-Files)
-
 ## System instructions
 Start the server and pull up iTrust2.
 
