@@ -1,4 +1,12 @@
 ### Overview:
+This page explains each of the requirements being asked to add to the iTrust2 healthcare system. The updates will be taking place beginning on October 11, 2017 and will be complete to deliver to customers on November 21, 2017.
+
+Below includes multiple sections:
+ - Glossary defining common terms used in the project wiki.
+ - Functional requirements includes a link to each of the enhancement's details.
+ - Use case diagram describes how the updated functionality will be able to be used and by who.
+ - Non-functional requirements explain the important business aspects of the updates.
+ - Constraints explain how the updates will be made at a very high level.
 
 ### Glossary:
 
