@@ -21,7 +21,7 @@ Add diagnosis to office visit
 - Create a new diagnosis to database
 
 ## UC11  
-**index.html**
+**index.html** [(wireframe)](https://wireframe.cc/CP25X4)
 - Add a 'Forgot your password' link
 
 **[user]/ChangePassword.html**
