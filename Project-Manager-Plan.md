@@ -74,10 +74,10 @@
 |-----------------------------------------|-----------|---------|------------------|---------------|---------------|
 | Requirements and System Test Inspection |   1A      |  10     |  All             |   20 min      |  20 min       |
 | Team Check-in with Manager              |   1A      |  11     |  All             |   20 min      |  10 min       |
-| Iteration Design                        |   1A      |  12     |                  |   1 hr        |               |
-| Cucumber Acceptance Features            |   1A      |  13     |  ksmitch3        |   3 hr        |               |
-| Iteration Development                   |   1A      |  14     |  All             |   7 hr        |               |
-| Update Project Manager Wiki             |   1A      |  15     |  crestrof        |   1 hr        |               |
+| Iteration Design                        |   1A      |  12     |  All             |   1 hr        |  8 hr         |
+| Cucumber Acceptance Features            |   1A      |  13     |  ksmitch3        |   3 hr        |  3 hr         |
+| Iteration Development                   |   1A      |  14     |  All             |   7 hr        |  5 hr         |
+| Update Project Manager Wiki             |   1A      |  15     |  crestrof        |   1 hr        |  1 hr         |
 | Create Acceptance Scenarios for UC9     |   1A      |  16     |  pkamala         |   20 min      |  20 min       |
 | Create Acceptance Scenarios for UC10    |   1A      |  17     |  jtwall3         |   20 min      |  20 min       |
 | Create Acceptance Scenarios for UC11    |   1A      |  18     |  pkamala         |   20 min      |  20 min       |
@@ -85,12 +85,15 @@
 | Fix typo in UC10                        |   1A      |  20     |  crestrof        |   5  min      |  2 min        |
 | Add admin actor in Use Case Diagram     |   1A      |  21     |  wjglas          |   30 min      |  30 min       |
 | Add UC9 to subflows                     |   1A      |  22     |  pkamala         |   30 min      |  30 min       |
-| Enhance the Requirements Page           |   1A      |  23     |  crestrof        |   1 hr        |               |
+| Enhance the Requirements Page           |   1A      |  23     |  crestrof        |   1 hr        |  2 hr         |
 | Update UC10 Data Format                 |   1A      |  24     |jtwall3 & crestrof|   20 min      |  20 min       |
 | Separate ICD-10 Code Tests              |   1A      |  25     |jtwall3 & crestrof|   30 min      |  20 min       |
 | Update System Test Plan Details         |   1A      |  26     |jtwall3 & pkamala |   20 min      |  20 min       |
 | Update Alternative Flow names           |   1A      |  27     |  pkamala         |   5  min      |  10 min       |
-| Implement UC9 - Prescriptions (Backend) |   1A      |  28     |  wjglas          |   4 hr        |               |
+| Implement UC9 - Prescriptions (Backend) |   1A      |  28     |  wjglas          |   4 hr        |  8 hr         |
+| Create wireframes for each new use case |   1A      |  29     |jtwall3 & pkamala |   3 hr        | 3 hr          |
+| Add Design Decisions to Design Document |   1A      |  30     |  wjglas          |   1 hr        |  1 hr         |
+| HTML Pages / Wireframing (dup. of 29)   |   1A      |  31     |jtwall3 & pkamala |   0 hr        |   0 hr        |
 
 
 <h3> Iteration 1B </h3>
