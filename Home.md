@@ -3,17 +3,16 @@ We are team #1 for a reason.
 
 ## Useful links to use throughout the project:
 
-* [Team Project Overview](https://pages.github.ncsu.edu/engr-csc326-staff/326-course-materials/team-project/)
-
 * [Teaching Staff GitHub Repo](https://github.ncsu.edu/engr-csc326-staff/iTrust2-v1)
 
-* [Ground Rules](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Ground-Rules)
+* [Team Project Overview](https://pages.github.ncsu.edu/engr-csc326-staff/326-course-materials/team-project/)
 
-* [Team Goals](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Team-Goals)
-
-* [Design Document](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Design-Document)
+  * [Ground Rules](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Ground-Rules)
+  * [Team Goals](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Team-Goals)
 
 * [Project Manager Plan](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Project-Manager-Plan)
+
+* [Design Document](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Design-Document)
 
 * [System Test Plan](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/System-Test-Plan)
 
