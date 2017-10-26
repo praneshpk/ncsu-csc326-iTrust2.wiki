@@ -21,20 +21,20 @@ Create a page where administrators can add and update the ICD-10 codes in iTrust
 - Add or update diagnoses to database
 
 ## UC11  
-**index.html** [(wireframe)](https://wireframe.cc/CP25X4)
+**index.html** [(wireframe)](https://wireframe.cc/CP25X4)  
 Add ontop of the current index.html  
 - Add a 'Forgot your password' link
 
-**ResetPassword.html** [(wireframe)](https://wireframe.cc/xiBz8U)
+**ResetPassword.html** [(wireframe)](https://wireframe.cc/xiBz8U)  
 Create a page to enable the user to reset their password through email  
 - Reset password page
 - Has email field
 
-**[user]/ChangePassword.html** [(wireframe)](https://wireframe.cc/uXkpri)
+**[user]/ChangePassword.html** [(wireframe)](https://wireframe.cc/uXkpri)  
 Create a page where they can change their password  
 - Change your password page
 
-**ChangePassword.html?t=[randomtokenfromemail]** [(wireframe)](https://wireframe.cc/uXkpri)
+**ChangePassword.html?t=[randomtokenfromemail]** [(wireframe)](https://wireframe.cc/uXkpri)  
 Same as the page above  
 - Change password page from email
 
