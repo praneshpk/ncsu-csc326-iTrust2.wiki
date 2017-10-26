@@ -32,7 +32,7 @@ Cameron Estroff: CRE
 
 Will Glas: _____________
 
-Tucker Wall: _____________
+Tucker Wall: JTW
 
 Pranesh Kamalakanthan: _____________
 
