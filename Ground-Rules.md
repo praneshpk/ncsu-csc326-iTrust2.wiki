@@ -28,7 +28,7 @@ Below are the ground rules our team established at the beginning of the project.
 
 Each team member should initial here to show they agree with the ground rules:
 
-Cameron Estroff: _____________
+Cameron Estroff: _____CRE________
 
 Will Glas: _____________
 
