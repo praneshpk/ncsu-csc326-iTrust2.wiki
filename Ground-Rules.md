@@ -30,7 +30,7 @@ Each team member should initial here to show they agree with the ground rules:
 
 Cameron Estroff: CRE
 
-Will Glas: _____________
+Will Glas: WJG
 
 Tucker Wall: JTW
 
