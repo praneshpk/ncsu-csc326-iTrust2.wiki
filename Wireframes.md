@@ -12,7 +12,6 @@ Create a page to view prescriptions in the system
 - Select and renew prescriptions with a button
 
 **admin/UpdateNDC.html** [(wireframe)](https://wireframe.cc/jzTIVE)
-
 A page for the admin to add / update NDC codes
 
 ## UC10  
