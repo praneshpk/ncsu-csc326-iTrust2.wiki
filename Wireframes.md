@@ -12,7 +12,11 @@ Create a page to view prescriptions in the system
 - Select and renew prescriptions with a button
 
 **admin/UpdateNDC.html** [(wireframe)](https://wireframe.cc/jzTIVE)
-- A page for the admin to add / update NDC codes
+
+A page for the admin to add / update NDC codes
+
+**patient/ViewPrescriptions.html** [(wireframe)](https://wireframe.cc/tl7PCR)
+A page for the patient to view all their prescriptions
 
 ## UC10  
 **hcp/DocumentOfficeVisit.html**[(wireframe)](https://wireframe.cc/sdhMuN)  
