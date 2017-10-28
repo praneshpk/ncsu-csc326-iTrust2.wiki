@@ -16,6 +16,7 @@ Create a page to view prescriptions in the system
 A page for the admin to add / update NDC codes
 
 **patient/ViewPrescriptions.html** [(wireframe)](https://wireframe.cc/tl7PCR)
+
 A page for the patient to view all their prescriptions
 
 ## UC10  
