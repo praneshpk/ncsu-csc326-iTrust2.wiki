@@ -1,5 +1,5 @@
 ### Overview:
-This page explains each of the requirements being asked to add to the iTrust2 healthcare system. The updates will be taking place beginning on October 11, 2017 and will be complete to deliver to customers on November 21, 2017.
+This page explains each of the [requirements](https://pages.github.ncsu.edu/engr-csc326-staff/326-course-materials/team-project/problem-stmt) being asked to add to the iTrust2 healthcare system. The updates will be taking place beginning on October 11, 2017 and will be complete to deliver to customers on November 21, 2017.
 
 Below includes multiple sections:
  - Glossary defining common terms used in the project wiki.
