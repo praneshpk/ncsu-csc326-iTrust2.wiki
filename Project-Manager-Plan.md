@@ -102,9 +102,9 @@
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
-| Inspection Design Document Issues |     1B      |         |     ksmitch3 & wjglas     |               |             |
-| Inspection WireFrame Issues |     1B      |         |    jtwall3 & pkalama      |               |             |
-| Inspection Cucumber feature Issues |     1B      |         |     ksmitch3     |               |             |
+| Inspection Design Document Issues |     1B      |         |     ksmitch3 & wjglas     |      1.5 hours         |             |
+| Inspection WireFrame Issues |     1B      |         |    jtwall3 & pkalama      |      1 hour         |             |
+| Inspection Cucumber feature Issues |     1B      |         |     ksmitch3     |        30 minutes       |             |
 | UC9 Front End |     1B      |         |    pkalama      |        3 hours       |             |
 | UC9 Back End |     1B      |         |     wjglas     |       4 hours        |             |
 | UC9 Cucumber Testing |     1B      |         |     ksmitch3     |       2 hours        |             |
