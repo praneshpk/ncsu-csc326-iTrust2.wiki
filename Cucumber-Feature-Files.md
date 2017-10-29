@@ -24,6 +24,7 @@ Scenario Outline: Valid Diagnosis creation
     When an admin attempts to create a new diagnosis with the ICD-10 code <icdCode> and name <name>
     Then the diagnosis is successfully created with the given information
     
+Examples:
     | icdCode     | name                                   |
     | T68         | Hypothermia                            |
     | W56         | Contact with nonvenomous marine animal |
@@ -45,6 +46,7 @@ Scenario Outline: Duplicate Diagnosis creation
     When an admin attempts to create a new diagnosis with the ICD-10 code <icdCode> and name <name>
     Then the diagnosis is not successfully created
     
+Examples:
     | icdCode     | name                                   |
     | T68         | Hypothermia                            |
     | W56         | Contact with nonvenomous marine animal |
@@ -119,6 +121,7 @@ Scenario Outline: Add prescription to office visit
     And this prescription is selected and assigned a dosage <dosage>, start date <start>, end date <end>, and number of renewals <renewals>
     Then the prescription is sucessfully perscribed to the patient
     
+Examples:
     | ndcCode     | name                     | dosage | start      | end       | renewals |
     |63323-459-09 | Heparin Sodium Injection | 34.1   | 12/24/2017 | 3/05/2018 | 0        | 
     |0409-6509-01 | Vancomycin               | 15.0   | 05/22/2018 | 8/09/2018 | 1        |
@@ -131,6 +134,7 @@ Scenario Outline: Add diagnosis to office visit
     And this diagnosis is selected
     Then the diagnosis is sucessfully given to the patient
     
+Examples:
     | icdCode     | name                                   |
     | T68         | Hypothermia                            |
     | W56         | Contact with nonvenomous marine animal |
@@ -142,6 +146,7 @@ Scenario Outline: Edit patient demographics
     And the HCP selects to edit their demographics to <firstName>, <lastName>, <email>, <address1>, <city>, <zip> and <phone>
     Then the patient's demographics are successfully updated
     
+Examples:
     | firstName      | lastName      | email                   | address1         | city       | zip   | phone      |
     | Richard        | Smith         | richsmith@gmail.com     | 4555 Normie Road | Gray Town  | 27545 | 1234569123 |
     | Banana         | Man           | fruitsmoothie@gmail.com | 4555 Tropics Ln  | Apple Town | 27738 | 9192222222 |
