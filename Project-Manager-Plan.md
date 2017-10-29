@@ -18,10 +18,10 @@
   * Process Leader - Will
 
 * **Iteration 1B:**
-  * Team Leader - Will
+  * Team Leader - Tucker
   * Development Leader - Pranesh
   * Planning Leader - Cameron
-  * QA Leader - Tucker
+  * QA Leader - Will
   * Process Leader - Kat
 
 * **Iteration 2A:**
@@ -32,9 +32,9 @@
   * Process Leader - Tucker
 
 * **Iteration 2B:**
-  * Team Leader - Tucker
+  * Team Leader - Will
   * Development Leader - Kat
-  * Planning Leader - Will
+  * Planning Leader - Tucker
   * QA Leader - Pranesh
   * Process Leader - Cameron
 
@@ -102,7 +102,11 @@
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
-| Task                   |           |         |          |               |             |
+| Task                   |     1B      |         |          |               |             |
+| Task                   |     1B      |         |          |               |             |
+| Task                   |     1B      |         |          |               |             |
+| Task                   |     1B      |         |          |               |             |
+| Task                   |     1B      |         |          |               |             |
 
 <h3> Iteration 2A </h3>
 
