@@ -2,21 +2,19 @@ This is the page containing our wire frames for each use case.
 
 ## UC9 
 **hcp/AddPrescription.html** [(wireframe)](https://wireframe.cc/kUguLz)  
-Create a prescription page  
+Create a prescription page.  
 - Select a patient
 - Prescription data fields
 - (Optional field) associate with an office visit
 
 **hcp/ManagePrescriptions.html** [(wireframe)](https://wireframe.cc/V55MCU)  
-Create a page to view prescriptions in the system  
+Create a page to view prescriptions in the system.  
 - Select and renew prescriptions with a button
 
-**admin/UpdateNDC.html** [(wireframe)](https://wireframe.cc/jzTIVE)
-
+**admin/UpdateNDC.html** [(wireframe)](https://wireframe.cc/jzTIVE)  
 A page for the admin to add / update NDC codes
 
-**patient/ViewPrescriptions.html** [(wireframe)](https://wireframe.cc/tl7PCR)
-
+**patient/ViewPrescriptions.html** [(wireframe)](https://wireframe.cc/tl7PCR)  
 A page for the patient to view all their prescriptions
 
 ## UC10  
