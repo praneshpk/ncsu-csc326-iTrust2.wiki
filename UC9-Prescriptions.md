@@ -21,7 +21,7 @@ The administrator should be able to update the list of NDCs in the system.
 | 900 | HCP creates a prescription | HCP | Patient | Create | Yes |
 | 901 | HCP associates prescription to office visit | HCP | Patient | Edit | Yes |
 | 902 | Patient views their prescription | Patient | HCP | View | Yes |
-| 903 | An admin updates the list of prescriptions in iTrust2 | Admin | None | Edit | No |
+| 903 | An admin updates the list of NDCs in iTrust2 | Admin | None | Edit | No |
 
 ## 9.6 Data Format
 ### HCP
