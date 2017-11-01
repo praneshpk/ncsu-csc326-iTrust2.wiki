@@ -24,6 +24,7 @@ The administrator should be able to update the list of NDCs in the system.
 | 903 | An admin updates the list of prescriptions in iTrust2 | Admin | None | Edit | No |
 
 ## 9.6 Data Format
+### HCP
 | Field | Format |
 |-------|-------|
 |Name | String (pre-determined from dropdown) |
@@ -31,6 +32,12 @@ The administrator should be able to update the list of NDCs in the system.
 |Start date| MM/DD/YYYY|
 |End date | MM/DD/YYYY|
 |Number of renewals| Non-negative integer (handled without user input) |
+
+### Admin
+| Field | Format |
+|-------|-------|
+|Code| ####-####-## |
+|Name| String|
 
 ## 9.7 Acceptance Scenarios
 Assuming the health metrics / office visit for each scenario has already been created as per [UC8](https://github.ncsu.edu/engr-csc326-staff/iTrust2-v1/wiki/uc8)
