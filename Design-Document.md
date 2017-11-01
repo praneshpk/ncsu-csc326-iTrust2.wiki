@@ -2,7 +2,9 @@
 ## UC9
 Our design for adding prescriptions is pretty cut and dry from the REST API design paradigm.
 There will be a page for adding prescriptions to the system in the HCP's view, and from there a prescription can be created, associated with a patient, and then optionally associated with an office visit that already exists in the system. This page will call an endpoint in APIPrescriptionController which will create the Prescription object using a PrescriptionForm, add it to a list of the prescriptions for the selected patient, and add it to the office visit if one was specified.
+
 In the backend, Prescription is a persistent class that will have a table in the database. Each Patient object will have a list of Prescription objects that are associated with it. Each OfficeVisit will also have a list of Prescription objects. There will also be a page only accessible to admin users that allows NDC codes to be added. This will be facilitated by a table in the DB storing the added NDC codes and the associated name, an NDCCode object with a code field and a name field, and an endpoint in the prescription controller that allows NDC codes to be added to the system. We decided on excluding the ability to delete NDC codes due to the problems that would create with prescriptions assigned that code. Note that we made the same decision with ICD-10 codes for the same reason.
+
 Functionality also exists for renewing prescriptions. The database keeps track of how many renewals each prescription has left for the given time frame, and there is an endpoint in the APIPrescriptionController that allows for renewal of prescriptions, which simply decrements the number of renewals that the prescription has left. HCPs will have the ability to renew prescriptions through the Manage Prescriptions webpage.
 ![Prescription UML Diagram](https://media.github.ncsu.edu/user/4611/files/440e8e58-ba5a-11e7-987c-6e57114f429d)
 ## UC10
@@ -11,6 +13,7 @@ Admin users can create new Diagnoses by providing an ICD-10 code and the name of
 ![diagnosis 2](https://media.github.ncsu.edu/user/4621/files/4d30ef16-b9f7-11e7-9b47-9c9152da1b5d)
 ## UC11
 Any user will be able to click a change password link from the nav bar. After they enter their current password and new password and click submit, the webpage will post to the saveChangePassword endpoint with the new password. The controller will get the user context and change that user's password to the submitted password.
+
 Allowing users to reset their password will be facilitated by the PasswordResetToken object, which will be stored in the database. If a user forgets their password, they can click the reset password button from the login page. They will enter their username and email address, and if they correspond to the same user, a PasswordResetToken will be created, and a link containing the token string and user id will get sent to the email address. The user will open this email and click the link, and this will post to the validateResetPassword endpoint, which will validate the user and the token. This method will also set the user context to be the current user. From there, the user is taken to a page to enter a new password, which will then be posted to the saveResetPassword method for the password to be changed.
 ![PW UML Diagram](https://media.github.ncsu.edu/user/4611/files/d5d470a0-ba5a-11e7-87c9-688bba187640)
 ## UC12
