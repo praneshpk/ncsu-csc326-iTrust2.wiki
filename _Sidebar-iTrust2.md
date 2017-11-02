@@ -4,7 +4,7 @@
   * [Ground Rules](Ground-Rules)
   * [Team Goals](Team-Goals)
 * [Project Manager Plan](Project-Manager-Plan)
-* [Executive Summaries](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Executive-Summaries)
+* [Executive Summaries](Executive-Summaries)
 * [Design Document](Design-Document)
 * [System Test Plan](System-Test-Plan)
 * [Wireframes](Wireframes)
