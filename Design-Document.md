@@ -18,4 +18,4 @@ Allowing users to reset their password will be facilitated by the PasswordResetT
 ![PW UML Diagram](https://media.github.ncsu.edu/user/4611/files/d5d470a0-ba5a-11e7-87c9-688bba187640)
 ## UC12
 HCP users can modify a patient's demographics when logging an office visit for them. The user will be given the option to edit patient demographics through a button click. We will update the existing documentOfficeVisit.html to include fields for editing patient demographics, and use the existing APIPatientController methods to post to the 
-![edit patient demographcs - page 1](https://media.github.ncsu.edu/user/4621/files/467fd3f4-b3ed-11e7-9b82-8db1745bbc03)
+![edit patient demographics](https://media.github.ncsu.edu/user/4621/files/36af3f04-bf65-11e7-96e3-30c25c068f90)
