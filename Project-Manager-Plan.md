@@ -25,9 +25,9 @@
   * Process Leader - Kat
 
 * **Iteration 2A:**
-  * Team Leader - Pranesh
+  * Team Leader - Kat
   * Development Leader - Will
-  * Planning Leader - Kat
+  * Planning Leader - Pranesh
   * QA Leader - Cameron
   * Process Leader - Tucker
 
@@ -39,9 +39,9 @@
   * Process Leader - Cameron
 
 * **Delivery:**
-  * Team Leader - Kat
+  * Team Leader - Cameron
   * Development Leader - Tucker
-  * Planning Leader - Cameron
+  * Planning Leader - Kat
   * QA Leader - Will
   * Process Leader - Pranesh 
 
