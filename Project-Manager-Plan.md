@@ -109,6 +109,8 @@
 | UC9 Back End |     1B      |     28    |     wjglas     |       8 hours        |       14 hours      |
 | UC9 Testing |     1B      |    40     |     ksmitch3     |       3 hours        |       5 hours      |
 
+![Burndown Chart](https://media.github.ncsu.edu/user/4675/files/a39d1ba8-bf57-11e7-9629-fe436e57dc25)
+
 <h3> Iteration 2A </h3>
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
