@@ -110,7 +110,7 @@
 | UC9 Back End |     1B      |     28    |     wjglas     |       8 hours        |       14 hours      |
 | UC9 Testing |     1B      |    40     |     ksmitch3     |       3 hours        |       5 hours      |
 
-![Burndown Chart](https://media.github.ncsu.edu/user/4675/files/f6575ad8-bf58-11e7-8f7c-bd85cf293bcd)
+![Burndown Chart](https://media.github.ncsu.edu/user/4675/files/f6d1a85a-bf63-11e7-8aea-c6b0b09bdfcb)
 
 <h3> Iteration 2A </h3>
 
