@@ -15,6 +15,8 @@ We are team #1 for a reason.
 
 * [Project Manager Plan](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Project-Manager-Plan)
 
+* [Executive Summaries](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Executive-Summaries)
+
 * [Design Document](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Design-Document)
 
 * [System Test Plan](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/System-Test-Plan)
