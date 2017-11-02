@@ -10,7 +10,7 @@ Functionality also exists for renewing prescriptions. The database keeps track o
 ## UC10
 Each Diagnosis is associated with an office visit. Office Visits can have multiple diagnoses associated with it. Patients can view current and past Diagnoses associated with themselves by viewing their office visits.
 Admin users can create new Diagnoses by providing an ICD-10 code and the name of the diagnosis. They can then edit existing diagnoses, but cannot delete them.
-![diagnosis 2](https://media.github.ncsu.edu/user/4621/files/4d30ef16-b9f7-11e7-9b47-9c9152da1b5d)
+![uc10uml](https://media.github.ncsu.edu/user/3797/files/1d073398-bf67-11e7-97f0-5379dd6e1d78)
 ## UC11
 Any user will be able to click a change password link from the nav bar. After they enter their current password and new password and click submit, the webpage will post to the saveChangePassword endpoint with the new password. The controller will get the user context and change that user's password to the submitted password.
 
