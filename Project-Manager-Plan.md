@@ -102,7 +102,7 @@
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
-| 11/26 Inspection |     1B     | 
+| 10/26 Inspection |     1B     |   32   |    jtwall3    |     1 hour     |     1.5 hours   |
 | Inspection Design Document Issues |     1B      |    44     |     ksmitch3 & wjglas     |      1.5 hours         |  1 hour           |
 | Inspection WireFrame Issues |     1B      |     43    |    jtwall3 & pkalama      |      1 hour         |      30 minutes       |
 | Inspection Cucumber feature Issues |     1B      |     45    |     ksmitch3     |        30 minutes       |      15 minutes       |
