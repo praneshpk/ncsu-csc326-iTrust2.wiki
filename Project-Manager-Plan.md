@@ -116,7 +116,12 @@
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
-| Task                   |           |         |          |               |             |
+| Code/Test Inspection   |    2A     |   55    |  All     | 2 hours       | 3 hours     |
+| Implement UC10 - Diagnosis (Backend)|2A|34   | crestrof | 15 hours      | 24 hours    |
+| Implement UC10 - Diagnosis (Frontend)|2A|37  | crestrof | 8 hours       | 12 hours    |
+|Fix checkstyle warnings to get green ball|2A|59| crestrof| 1 hour        | 30 mins     |
+
+![burndown - iteration 2a](https://media.github.ncsu.edu/user/4621/files/5662e906-c4e5-11e7-9d32-04f20ce718b2) 
 
 <h3> Iteration 2B </h3>
 
