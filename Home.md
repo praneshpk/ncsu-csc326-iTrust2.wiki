@@ -9,6 +9,8 @@ We are team #1 for a reason.
 
   * [Developer's Guide](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Developer's-Guide)
 
+  * [User's Guide](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/User's-Guide)
+
   * [Ground Rules](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Ground-Rules)
 
   * [Team Goals](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Team-Goals)
