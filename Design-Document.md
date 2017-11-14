@@ -8,7 +8,7 @@ In the backend, Prescription is a persistent class that will have a table in the
 Functionality also exists for renewing prescriptions. The database keeps track of how many renewals each prescription has left for the given time frame, and there is an endpoint in the APIPrescriptionController that allows for renewal of prescriptions, which simply decrements the number of renewals that the prescription has left. HCPs will have the ability to renew prescriptions through the Manage Prescriptions webpage.
 ![Prescription UML Diagram](https://media.github.ncsu.edu/user/4611/files/440e8e58-ba5a-11e7-987c-6e57114f429d)
 ## UC10
-Each Diagnosis is associated with an office visit. Office Visits can have multiple diagnoses associated with it. Patients can view current and past Diagnoses associated with themselves by viewing their office visits.
+Each Diagnosis is associated with an office visit. Office Visits can have a diagnosis associated with it. Patients can view current and past Diagnoses associated with themselves by viewing their office visits.
 Admin users can create new Diagnoses by providing an ICD-10 code and the name of the diagnosis. They can then edit existing diagnoses, but cannot delete them.
 ![uc10uml](https://media.github.ncsu.edu/user/3797/files/1d073398-bf67-11e7-97f0-5379dd6e1d78)
 ## UC11
