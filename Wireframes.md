@@ -26,6 +26,10 @@ Add diagnosis capability to current office visit page
 Create a page where administrators can add and update the ICD-10 codes in iTrust2  
 - Add or update diagnoses to database
 
+**patinet/viewOfficeVisit.html** [(wireframe)](https://wireframe.cc/yuTUKh)
+This is an update to the view office visit page.
+- Adding the ability to view the diagnosis.
+
 ## UC11  
 **index.html** [(wireframe)](https://wireframe.cc/CP25X4)  
 Add ontop of the current index.html  
