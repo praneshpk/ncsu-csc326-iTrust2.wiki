@@ -1,7 +1,7 @@
 ## [iTrust2](../)
 * [Teaching Staff GitHub Repo](https://github.ncsu.edu/engr-csc326-staff/iTrust2-v1)
 * [Overview](https://pages.github.ncsu.edu/engr-csc326-staff/326-course-materials/team-project/)
-  * [Developer's Guide](https://github.ncsu.edu/engr-csc326-staff/iTrust2-v1/wiki/developers-guide)
+  * [Developer's Guide](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Developer's-Guide)
   * [Ground Rules](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Ground-Rules)
   * [Team Goals](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Team-Goals)
 * [Project Manager Plan](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Project-Manager-Plan)
