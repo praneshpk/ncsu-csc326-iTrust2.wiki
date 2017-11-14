@@ -80,6 +80,7 @@ The other team members should now clone the repository and import iTrust2 to the
 # iTrust2 REST API Information
 1. Make a GET request to /login and grab the _csrf token from the hidden input at the top of the Login form
 2. Make a POST request to /login with the _csrf token from above and a valid username + password. Add these as key/value pairs and set the body type to x-www-form-urlencoded as so: 
+![o3ecer2](https://media.github.ncsu.edu/user/3797/files/cd043e00-c8c0-11e7-99ec-bb8a61a1959a)
 3. Make any requests to API resources (/api/v1/**). You do not need to supply a username and password for these requests -- Spring will keep track of the session and authenticate automatically as long as you remain in the current session.
 4. (Optionally) make a POST request to /logout with the CSRF token when you're done.
 
