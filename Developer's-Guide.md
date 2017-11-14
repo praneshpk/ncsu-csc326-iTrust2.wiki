@@ -53,8 +53,8 @@ An Admin user is required to start using iTrust2. It's also helpful to have a HC
 
 Run edu.ncsu.csc.itrust2.utils.HibernateDataGenerator in the src/test/java/ folder to create a starting set of users.
 
-##Run iTrust2 on Tomcat
-iTrust2 is set up to be deployed as a war on Tomcat 9. This deployment can be completed in the Eclipse workspace. Follow the instructions in the CSC326 Technology Installation Guide for setting up a Tomcat server in Eclipse.
+## Run iTrust2 on Tomcat
+iTrust2 is set up to be deployed as a war on Tomcat 9. This deployment can be completed in the Eclipse workspace. Follow the instructions in the [CSC326 Technology Installation Guide for setting up a Tomcat server in Eclipse](https://pages.github.ncsu.edu/engr-csc326-staff/326-course-materials/install/#phase-6-server-setup).
 
 In the Servers View, right click on the Tomcat 9 Server and select Add and Remove. iTrust2 should be listed in the available block. Select it and click the Add > button. Click Finish.
 
