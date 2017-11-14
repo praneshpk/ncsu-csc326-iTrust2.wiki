@@ -3,9 +3,9 @@ An HCP user (Health Care Professional) has all the rights and functional ability
 
 This includes:
 
-1. **Viewing Appointment Requests -** TODO
+1. **Viewing Appointment Requests -** Once a patient submits an appointment request, the HCP selects this option to view any and all of the appointment requests. Once the HCP selects an appointment to respond to, they can either accept or reject the appointment. If it is accepted, the appointment will now show up in 'Upcoming Appointments' for the HCP.
 
-2. **Viewing Upcoming Appointments -** TODO
+2. **Viewing Upcoming Appointments -** Once an appointment request is accepted, the appointment details will show up on this page. There is no additional functionality on this page besides just viewing future appointment requests that the HCP has already accepted.
 
 3. **Documenting Office Visits -** TODO
 
