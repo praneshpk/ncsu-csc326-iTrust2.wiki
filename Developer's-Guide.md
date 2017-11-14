@@ -15,11 +15,11 @@ Navigate to the iTrust2 repository in your favorite browser. Click the Clone or 
 ### Extract iTrust2 into Repo
 Extract the contents of the ZIP, including README.txt and .gitignore into the local copy of your repository. When you are done, the directory structure should look like the following:
 
-    `csc326-20X-Y-Z #Where X is your lab section, Y is the project abbreviation, and Z is your team number
+    csc326-20X-Y-Z #Where X is your lab section, Y is the project abbreviation, and Z is your team number
          |--- iTrust2
              |--- iTrust2 sub folders
          |--- .gitignore
-         |--- README.txt`
+         |--- README.txt
 
 Your directory structure should not have iTrust2 or any of the other files inside of some other folder. Your project structure needs to look exactly like the one above does.
 
