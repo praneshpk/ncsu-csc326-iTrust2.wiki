@@ -29,6 +29,6 @@ This includes functionality on the following pages:
 
 3. **Viewing Previous Office Visits -** After the office visit, the patient has the ability to go into the system and view details about their past office visits on this page. The left side of the page shows a list of past office visits for this user. Once an office visit is selected, the right side displays all of the information that the HCP entered during the office visit. The patient is not able to change any of the information, just view it.
 
-4. **Viewing Prescriptions -** 
+4. **Viewing Prescriptions -** The patient has the ability to see any prescriptions given to them on this page. They need to select a prescription first from the left side. All of the details will then be displayed on the right. Since the user is not allowed to edit any of the information, they are required to ask the HCP to do it for them.
 
 5. **Editing Personal Demographics -** If the patient has any demographics change that they'd like to update then this page is where to do it. For the patient, all of the basic information such as name, address and email can be updated. In addition, health demographics can be edited such as blood type, gender, and ethnicity.
