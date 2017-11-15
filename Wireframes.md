@@ -51,7 +51,7 @@ Create a page where they can change their password
 - Change your password page
 - This will be a new option in the drop down called "Change Password" on the index.html for all users
 
-**ChangePassword.html?t=[randomtokenfromemail]** [(wireframe)](https://wireframe.cc/uXkpri)  
+**ChangePassword.html?t=[randomtokenfromemail]** [(wireframe)](https://wireframe.cc/8Ky1Sc)  
 Same as the page above  
 - Change password page from email
 
