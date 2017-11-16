@@ -127,8 +127,14 @@
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
-| Task                   |           |         |          |               |             |
-
+| Implement UC11 - Reset Password (FrontEnd)|           |         |          |               |             |
+| Implement UC11 - Reset Password (Backend)|           |         |          |               |  
+| |           |         |          |               |  
+| |           |         |          |               |  
+| |           |         |          |               |  
+| |           |         |          |               |  
+| |           |         |          |               |  
+| |           |         |          |               |  
 <h3> Delivery </h3>
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
