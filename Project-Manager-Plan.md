@@ -127,14 +127,20 @@
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
-| Implement UC11 - Reset Password (FrontEnd)|           |         |          |               |             |
-| Implement UC11 - Reset Password (Backend)|           |         |          |               |  
-| |           |         |          |               |  
-| |           |         |          |               |  
-| |           |         |          |               |  
-| |           |         |          |               |  
-| |           |         |          |               |  
-| |           |         |          |               |  
+| Implement UC11 - Reset Password (FrontEnd)|  2B         |  38       |   pkamala    |  5 hr             |   4 hr        |
+| Implement UC11 - Reset Password (Backend)|   2B        |   33      |  wjglas    |   7 hr            |  9 hr
+| Implement UC12 - HCP Edit Demographics (FrontEnd) | 2B          |  39       | ksmitch3         |               |  
+| Implement UC12 - HCP Edit Demographics (BackEnd) |   2B        |  35       |  ksmitch3        |               |  
+| Add cucumber tests for UC10 | 2B          |   61      |  jtwall3        |               |  
+| Add cucumber tests for UC12 |  2B         |   63      |   jtwall3       |               |  
+| Message at bottom of add prescription page doesn't change|  2B         |  66       |   crestrof       |               |  
+| Create User Guide Wiki|  2B         |  73       | crestrof         |               |  
+| Update and Finalize Project Manager Plan |   2B        |   75      |  crestrof        |               |  
+| Make UI Enhancements |   2B        |   77      | pkamala         |               |  
+| Add check for valid ICD-10 code |   2B        |   79      | crestrof         |               |  
+| Allow Updating ICD-10 codes |   2B        |  81       |   crestrof       |               |  
+| Fix diagnosis not displaying in past office visits | 2B          |  86       |  crestrof        |               |  
+
 <h3> Delivery </h3>
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
