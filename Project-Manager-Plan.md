@@ -141,6 +141,8 @@
 | Allow Updating ICD-10 codes |   2B        |  81       |   crestrof       |   1 hr        |  2 hr |
 | Fix diagnosis not displaying in past office visits | 2B          |  86       |  crestrof        |  1 hr     |   1 hr |
 
+![image](https://media.github.ncsu.edu/user/3797/files/50276bb6-ca62-11e7-8809-ad4a93f55f6a)
+
 <h3> Delivery </h3>
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
