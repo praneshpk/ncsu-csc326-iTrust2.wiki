@@ -127,24 +127,25 @@
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
 |------------------------|-----------|---------|----------|---------------|-------------|
-| Implement UC11 - Reset Password (FrontEnd)|  2B         |  38       |   pkamala    |  5 hr             |   4 hr        |
-| Implement UC11 - Reset Password (Backend)|   2B        |   33      |  wjglas    |   7 hr            |  9 hr
-| Implement UC12 - HCP Edit Demographics (FrontEnd) | 2B          |  39       | ksmitch3         |   2 hr        |  5 hr |
-| Implement UC12 - HCP Edit Demographics (BackEnd) |   2B        |  35       |  ksmitch3        | 2 hr           | 0 hr | 
-| Add cucumber tests for UC10 | 2B          |   61      |  jtwall3        |   4 hr        |  4 hr  |
-| Add cucumber tests for UC12 |  2B         |   63      |   jtwall3       |  4 hr         |  4 hr  |
-| Message at bottom of add prescription page doesn't change|  2B         |  66       |   crestrof    |    1 hr  | 1 hr |  
-| Create User Guide Wiki|  2B         |  73       | crestrof         |   1 hr          |  3 hr |
-| Update and Finalize Project Manager Plan |   2B        |   75      |  crestrof        |   1 hr     |  1 hr |
-| Make UI Enhancements |   2B        |   77      | pkamala         |   2 hr         |  5 hr |
-| Add check for valid ICD-10 code |   2B        |   79      | crestrof         | 1 hr        |  1 hr |
-| Allow Updating ICD-10 codes |   2B        |  81       |   crestrof       |   1 hr        |  2 hr |
-| Fix diagnosis not displaying in past office visits | 2B          |  86       |  crestrof        |  1 hr     |   1 hr |
+| Implement UC11 - Reset Password (FrontEnd)|  2B         |  38       |   pkamala    |  5 hr             |   4 hr        | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/38 |
+| Implement UC11 - Reset Password (Backend)|   2B        |   33      |  wjglas    |   7 hr            |  9 hr | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/33 |
+| Implement UC12 - HCP Edit Demographics (FrontEnd) | 2B          |  39       | ksmitch3         |   2 hr        |  5 hr | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/39 |
+| Implement UC12 - HCP Edit Demographics (BackEnd) |   2B        |  35       |  ksmitch3        | 2 hr           | 0 hr | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/35 |
+| Add cucumber tests for UC10 | 2B          |   61      |  jtwall3        |   4 hr        |  4 hr  | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/61 |
+| Add cucumber tests for UC12 |  2B         |   63      |   jtwall3       |  4 hr         |  4 hr  | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/63 |
+| Message at bottom of add prescription page doesn't change|  2B         |  66       |   crestrof    |    1 hr  | 1 hr | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/66 | 
+| Create User Guide Wiki|  2B         |  73       | crestrof         |   1 hr          |  3 hr | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/73 |
+| Update and Finalize Project Manager Plan |   2B        |   75      |  crestrof        |   1 hr     |  1 hr | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/75 |
+| Make UI Enhancements |   2B        |   77      | pkamala         |   2 hr         |  5 hr | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/77 |
+| Add check for valid ICD-10 code |   2B        |   79      | crestrof         | 1 hr        |  1 hr | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/79 |
+| Allow Updating ICD-10 codes |   2B        |  81       |   crestrof       |   1 hr        |  2 hr | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/81 |
+| Fix diagnosis not displaying in past office visits | 2B          |  86       |  crestrof        |  1 hr     |   1 hr | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/86 |
 
 ![image](https://media.github.ncsu.edu/user/3797/files/50276bb6-ca62-11e7-8809-ad4a93f55f6a)
 
 <h3> Delivery </h3>
 
-| Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
-|------------------------|-----------|---------|----------|---------------|-------------|
-| Task                   |           |         |          |               |             |
+| Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time | Issue Link |
+|------------------------|-----------|---------|----------|---------------|-------------|------------|
+| Add Cucumber Tests for UC11|  Delivery    | 62  | ksmitch3   |  5 hr    |             | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/62 |
+| Add autorefresh        |  Delivery   |   65  | pkamala | 2 hr   | 1 hr    | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/65 |   
