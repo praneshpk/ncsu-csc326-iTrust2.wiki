@@ -125,8 +125,8 @@
 
 <h3> Iteration 2B </h3>
 
-| Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time |
-|------------------------|-----------|---------|----------|---------------|-------------|
+| Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time | Issue Link |
+|------------------------|-----------|---------|----------|---------------|-------------|------------|
 | Implement UC11 - Reset Password (FrontEnd)|  2B         |  38       |   pkamala    |  5 hr             |   4 hr        | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/38 |
 | Implement UC11 - Reset Password (Backend)|   2B        |   33      |  wjglas    |   7 hr            |  9 hr | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/33 |
 | Implement UC12 - HCP Edit Demographics (FrontEnd) | 2B          |  39       | ksmitch3         |   2 hr        |  5 hr | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/39 |
