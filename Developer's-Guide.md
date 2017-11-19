@@ -95,8 +95,8 @@ Integration tests (Cucumber and Selenium) must have IT in their name *IT or IT* 
 We used Java Mail to send emails in iTrust2. You must add the following dependency within the <dependencies> tag in your pom.xml. You must also add this dependency in the same place in the pom-data.xml file in the Jenkins server.
 
 What to add:
-`<dependency>
-<groupId>com.sun.mail</groupId>
-<artifactId>javax.mail</artifactId>
-<version>1.6.0</version>
+`<dependency>  
+<groupId>com.sun.mail</groupId>  
+<artifactId>javax.mail</artifactId>  
+<version>1.6.0</version>  
 </dependency>`
