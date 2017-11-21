@@ -92,11 +92,21 @@ Unit tests must have Test in their name. *Test or Test* are valid names. This wi
 Integration tests (Cucumber and Selenium) must have IT in their name *IT or IT* are valid names. This will ensure that integration tests are run via the failsafe plugin.
 
 # Extra dependencies
-We used Java Mail to send emails in iTrust2. You must add the following dependency within the <dependencies> tag in your pom.xml. You must also add this dependency in the same place in the pom-data.xml file in the Jenkins server.
+We used Java Mail to send emails in iTrust2 and PhantomJS to run the black box tests. You must add the following dependency within the <dependencies> tag in your pom.xml. You must also add this dependency in the same place in the pom-data.xml file in the Jenkins server.
 
 What to add:  
 `<dependency>
     <groupId>com.sun.mail</groupId>
     <artifactId>javax.mail</artifactId>
     <version>1.6.0</version>
+</dependency>`
+`<dependency>
+   <groupId>com.github.detro.ghostdriver</groupId>
+   <artifactId>phantomjsdriver</artifactId>
+   <version>1.0.4</version>
+</dependency>
+<dependency>
+    <groupId>io.github.bonigarcia</groupId>
+    <artifactId>webdrivermanager</artifactId>
+    <version>1.7.2</version>
 </dependency>`
