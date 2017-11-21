@@ -1,5 +1,6 @@
-#Encryption Extra Credit
+# Encryption Extra Credit
 As per the extra credit listed in the problem statement of iTrust2, we configured our server to use encryption for increased data security.
+## Configuration
 To set up data encryption on your server (Windows only):
 1. First run the following command from the command prompt, where %JAVA_HOME% is the location of Java on your machine:
    `"%JAVA_HOME%\bin\keytool" -genkey -alias tomcat -keyalg RSA`
@@ -11,6 +12,7 @@ To set up data encryption on your server (Windows only):
     port="8443" keystoreFile="C:\Users\[currentuser]\.keystore" keystorePass="password"
     protocol="org.apache.coyote.http11.Http11NioProtocol" scheme="https"
     secure="true" sslProtocol="TLS" />`
+## Confirmation
 4. Save the XML and restart the server and you should be good to go.
 5. (Optional) If you want to ensure that your application can ONLY be accessed via a secured connection, add the following XML snippet to web.xml (same location as server.xml) anywhere before the web-app tag ends:
     `<security-constraint>
