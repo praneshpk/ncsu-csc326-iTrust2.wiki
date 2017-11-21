@@ -147,10 +147,12 @@
 
 | Task                   | Iteration | Issue # | Owner    | Time Estimate | Actual Time | Issue Link |
 |------------------------|-----------|---------|----------|---------------|-------------|------------|
-| Patient Name Does not Change  |  Delivery   |   42  | pkamala | 2 hr   |     | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/42 |   
-| Add Cucumber Tests for UC11|  Delivery    | 62  | ksmitch3   |  5 hr    |             | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/62 |
+| Patient Name Does not Change  |  Delivery   |   42  | pkamala | 2 hr   |  0 hr   | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/42 |   
+| Add Cucumber Tests for UC11|  Delivery    | 62  | ksmitch3   |  5 hr    |    4 hr      | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/62 |
 | Add autorefresh        |  Delivery   |   65  | pkamala | 2 hr   | 1 hr    | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/65 | 
-| Design Inspection (11/9)    |  Delivery   |   68  | all | 3 hr   |     | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/68 |
-| Create Developer's Guide Wiki |  Delivery   |   74  | crestrof | 2 hr   |     | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/74 |
-| Fix failing cucumber tests       |  Delivery   |   76  | jtwall3 | 5 hr   |     | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/76 | 
-| Add issue links to PM Plan  |  Delivery   |   91  | crestrof | 1 hr   |     | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/91 |             
+| Design Inspection (11/9)    |  Delivery   |   68  | all | 3 hr   | 3 hr    | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/68 |
+| Create Developer's Guide Wiki |  Delivery   |   74  | crestrof | 2 hr   | 1 hr    | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/74 |
+| Fix failing cucumber tests       |  Delivery   |   76  | jtwall3 | 5 hr   |  3 hr   | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/76 | 
+| Add issue links to PM Plan  |  Delivery   |   91  | crestrof | 1 hr   | 1 hr    | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/91 |     
+| Extra Credit: Add Encryption  |  Delivery   |   94  | wjglas | 4 hr   |     | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/94 |   
+| Finish PM Plan and Executive Summary  |  Delivery   |   96 | crestrof | 1 hr   |  1 hr   | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/96 |           
