@@ -154,7 +154,7 @@
 | Create Developer's Guide Wiki |  Delivery   |   74  | crestrof | 2 hr   | 1 hr    | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/74 |
 | Fix failing cucumber tests       |  Delivery   |   76  | jtwall3 | 5 hr   |  3 hr   | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/76 | 
 | Add issue links to PM Plan  |  Delivery   |   91  | crestrof | 1 hr   | 1 hr    | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/91 |     
-| Extra Credit: Add Encryption  |  Delivery   |   94  | wjglas | 4 hr   |     | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/94 |   
+| Extra Credit: Add Encryption  |  Delivery   |   94  | wjglas | 4 hr   |  5 hr   | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/94 |   
 | Finish PM Plan and Executive Summary  |  Delivery   |   96 | crestrof | 1 hr   |  1 hr   | https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/issues/96 |   
 
 ![image](https://media.github.ncsu.edu/user/3797/files/01b684ea-ce35-11e7-9a61-1842a955ca49)        
