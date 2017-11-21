@@ -16,3 +16,4 @@
   * [UC10 - Diagnoses](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/UC10-Diagnoses)
   * [UC11 - Password Functionality](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/UC11-PasswordFunctionality)
   * [UC12 - Edit Demographics (HCP)](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/UC12-EditDemographics)
+* [Encryption Extra Credit](https://github.ncsu.edu/engr-csc326-fall2017/csc326-TP-203-1/wiki/Encryption-Extra-Credit)
